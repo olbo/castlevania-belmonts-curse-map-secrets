@@ -40,9 +40,9 @@ Use key names such as `F4`, `Insert` or `M`. Set a shortcut to `None` to disable
 
 Experience statues have a separate toggle, off by default. Collected statues are hidden when **Hide collected / found** is enabled, including those collected before installing the mod.
 
-Version **0.1.10-preview.4** tracks 42 breakable walls and 58 door barricades using their individual save IDs. It tracks 12 scripted encounters across the Clock Tower, Catacombs, Main Hall and Hall of Mirrors separately. It removes duplicate guide pins inside five combat arenas and checks saved completion when a room temporarily reports a pickup or encounter as incomplete.
+Version **0.1.10** tracks 42 breakable walls and 58 door barricades using their individual save IDs. It tracks 12 scripted encounters across the Clock Tower, Catacombs, Main Hall and Hall of Mirrors separately. It removes duplicate guide pins inside five combat arenas and checks saved completion when a room temporarily reports a pickup or encounter as incomplete.
 
-If a completed marker stays visible, enable **Marker tooltips** and **Hide collected / found** in the filters. Hover over the marker until its label appears, then share `BepInEx/LogOutput.log` before restarting. The preview logs the marker ID, tracking method, completion result and filter setting.
+If a completed marker stays visible, enable **Marker tooltips** and **Hide collected / found** in the filters. Hover over the marker until its label appears, then share `BepInEx/LogOutput.log` before restarting. Map Secrets logs the marker ID, tracking method, completion result and filter setting.
 
 Spirit ghosts that grant clues appear under **Clues**, at their interaction points. Clue markers hide after obtaining the corresponding clue when **Hide collected / found** is enabled.
 
