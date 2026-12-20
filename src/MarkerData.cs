@@ -28,7 +28,8 @@ internal sealed class MarkerCatalog
                 || string.IsNullOrWhiteSpace(marker.World) || !marker.Room.StartsWith(marker.World + "_", StringComparison.Ordinal)
                 || !float.IsFinite(marker.X) || !float.IsFinite(marker.Y)
                 || !Enum.TryParse<MarkerKind>(marker.Kind, true, out var kind) || !Enum.IsDefined(typeof(MarkerKind), kind)
-                || marker.State is not ("activated" or "encounter" or "item" or "secret" or "observed" or "progression" or "unknown")
+                || marker.State is not ("activated" or "encounter" or "scripted" or "item" or "secret" or "observed" or "progression" or "unknown")
+                || (marker.State == "scripted" && (marker.FinalStep <= 0 || string.IsNullOrEmpty(marker.SaveId)))
                 || (marker.State == "secret" && marker.SecretIndex < 0)
                 || (marker.State == "item" && !data.Items.ContainsKey(marker.ItemId)))
                 throw new InvalidDataException("Invalid or duplicate marker.");
@@ -52,6 +53,7 @@ internal sealed class PickupMarker
     public string ItemId { get; set; } = "";
     public string CharacterGuid { get; set; } = "";
     public string State { get; set; } = "unknown";
+    public int FinalStep { get; set; }
     public int SecretIndex { get; set; } = -1;
     public List<string> ProgressKeys { get; set; } = new();
     public string Name { get; set; } = "";
@@ -81,15 +83,33 @@ internal static class MarkerRules
     internal static string CollectionSaveId(PickupMarker marker, string? alias)
         => !string.IsNullOrEmpty(alias) && !IsSharedPrefabId(marker, alias) ? alias! : marker.SaveId;
 
-    internal static CollectionState ReadCollectionState(string? savedState, string key = "activated")
+    // Permanent pickups and combat gates can be observed before room setup has
+    // restored their state. A negative observation cannot undo saved completion.
+    internal static CollectionState PermanentState(string? runtime, string? saved, string key, int finalStep = 2)
+    {
+        var current = ReadCollectionState(runtime, key, finalStep);
+        if (current == CollectionState.Collected) return current;
+        var persisted = ReadCollectionState(saved, key, finalStep);
+        if (persisted == CollectionState.Collected) return persisted;
+        return current == CollectionState.Unknown ? current : persisted;
+    }
+
+    internal static CollectionState ReadCollectionState(string? savedState, string key = "activated", int finalStep = 2)
     {
         if (string.IsNullOrWhiteSpace(savedState)) return CollectionState.Uncollected;
         try
         {
             using var json = JsonDocument.Parse(savedState);
             if (json.RootElement.ValueKind == JsonValueKind.Object && json.RootElement.TryGetProperty(key, out var value))
+            {
+                if (key == "state")
+                    return value.ValueKind == JsonValueKind.Number && value.TryGetInt32(out var step)
+                        ? step == finalStep ? CollectionState.Collected
+                            : step >= 0 && step < finalStep ? CollectionState.Uncollected : CollectionState.Unknown
+                        : CollectionState.Unknown;
                 return value.ValueKind switch { JsonValueKind.True => CollectionState.Collected,
                     JsonValueKind.False => CollectionState.Uncollected, _ => CollectionState.Unknown };
+            }
         }
         catch (JsonException) { }
         return CollectionState.Unknown;

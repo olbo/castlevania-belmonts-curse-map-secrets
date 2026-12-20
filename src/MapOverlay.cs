@@ -21,6 +21,7 @@ public sealed class MapOverlay : MonoBehaviour
     private MarkerTooltip? tooltip;
     private MapProjection? projection;
     private MarkerVisual? hovered;
+    private MarkerVisual? lastLogged;
     private float hoverStarted;
     private bool pointerMode;
     private bool hoverUnavailable;
@@ -159,6 +160,7 @@ public sealed class MapOverlay : MonoBehaviour
         menu?.Refresh(false, counts);
         tooltip?.Hide();
         hovered = null;
+        lastLogged = null;
         projection = null;
         markers.Clear();
         root = null;
@@ -334,11 +336,16 @@ public sealed class MapOverlay : MonoBehaviour
         if (best != hovered) { hovered = best; hoverStarted = Time.unscaledTime; tooltip?.Hide(); }
         if (best?.Pickup == null) { ClearHover(); return; }
         if (Time.unscaledTime - hoverStarted < 0.18f) return;
+        if (best != lastLogged)
+        {
+            lastLogged = best;
+            Plugin.Logger.LogInfo($"Marker hover: {best.Pickup.Id}, tracking={best.Pickup.State}, completion={best.Collected}, hideCollected={Plugin.HideCollected.Value}");
+        }
         var title = MarkerLabels.Title(best.Pickup, Plugin.Catalog.Items);
         var category = MarkerLabels.Category(best.Kind);
-        if (!best.Pickup.Verified) category += " · Approximate location";
+        if (!best.Pickup.Verified) category += " - Approximate location";
         var completion = MarkerLabels.Completion(best.Pickup, best.Collected);
-        if (completion.Length > 0) category += " · " + completion;
+        if (completion.Length > 0) category += " - " + completion;
         tooltip?.Show(title, category, anchor);
     }
 

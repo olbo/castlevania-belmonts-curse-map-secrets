@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "gameAssemblySha256": "59541a026f0e0dc29a05670d39b09c15e7020b1737543537d3b06821b28f58df",
+  "gameAssemblySha256": "540a5ab07d61cd0a71bc1d218ef1b740d0e4d692abbbae1451c83cbf78a994e9",
   "markers": [
     {
       "id": "World_Biome_01_Streets_Poor_Room_Gym_Boss_JeanneDArc_uid69:weapon:67b35013-4b97-4a56-8528-b014efd3993d:26.85:4.0",
@@ -84,6 +84,38 @@
       "symbol": "attack"
     },
     {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:experience::48.0:5.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
+      "kind": "experience",
+      "x": 48.0,
+      "y": 5.0,
+      "saveId": "e942fa5d-0488-4e0d-ae1d-4e45ec8178a8",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:wall:5c8b41c1-b3c4-4b0e-b158-42cd44cb1263:61.4:71.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
+      "kind": "wall",
+      "x": 61.4,
+      "y": 71.0,
+      "saveId": "5c8b41c1-b3c4-4b0e-b158-42cd44cb1263",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:challenge:594155a8-d734-44f6-bcd6-f04c41b19f2e:37.0:80.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
@@ -100,18 +132,34 @@
       "verified": true
     },
     {
-      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:experience::77.0:1.0",
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:experience::23.0:1.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
       "kind": "experience",
-      "x": 77.0,
+      "x": 23.0,
       "y": 1.0,
-      "saveId": "66006d2c-04c6-4e36-af87-73a3dfb4eb1e",
+      "saveId": "53987f65-dfec-4448-9df5-79b483a5cca7",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:wall:513780d0-308d-4a8d-b35b-e96c2fcb8e93:44.6:34.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
+      "kind": "wall",
+      "x": 44.6,
+      "y": 34.0,
+      "saveId": "513780d0-308d-4a8d-b35b-e96c2fcb8e93",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
       "source": "game",
       "verified": true
     },
@@ -123,22 +171,6 @@
       "x": 55.0,
       "y": 27.0,
       "saveId": "923fdc1e-7292-4d55-8003-e2711e800545",
-      "itemId": "",
-      "state": "activated",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "GPE_DestructibleSourceExperience(Clone)",
-      "source": "game",
-      "verified": true
-    },
-    {
-      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:experience::48.0:5.0",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
-      "kind": "experience",
-      "x": 48.0,
-      "y": 5.0,
-      "saveId": "e942fa5d-0488-4e0d-ae1d-4e45ec8178a8",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
@@ -180,13 +212,13 @@
       "verified": true
     },
     {
-      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:experience::23.0:1.0",
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82:experience::77.0:1.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
       "kind": "experience",
-      "x": 23.0,
+      "x": 77.0,
       "y": 1.0,
-      "saveId": "53987f65-dfec-4448-9df5-79b483a5cca7",
+      "saveId": "66006d2c-04c6-4e36-af87-73a3dfb4eb1e",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
@@ -260,6 +292,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room02_uid84:wall:7f58712e-9f8b-4672-b451-2dccdf94f76f:22.4:5.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room02_uid84",
+      "kind": "wall",
+      "x": 22.4,
+      "y": 5.0,
+      "saveId": "7f58712e-9f8b-4672-b451-2dccdf94f76f",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room03_uid81:experience::7.0:8.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room03_uid81",
@@ -304,6 +352,38 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room05_uid85:wall:9143a4d1-5880-4645-90a7-e6944c3160c9:60.6:18.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room05_uid85",
+      "kind": "wall",
+      "x": 60.6,
+      "y": 18.0,
+      "saveId": "9143a4d1-5880-4645-90a7-e6944c3160c9",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room05_uid85:wall:9deb12c5-caa6-4126-9e42-d7086d6b466f:31.6:18.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room05_uid85",
+      "kind": "wall",
+      "x": 31.6,
+      "y": 18.0,
+      "saveId": "9deb12c5-caa6-4126-9e42-d7086d6b466f",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
       "source": "game",
       "verified": true
     },
@@ -372,6 +452,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room09_uid90:wall:69f2c494-8df0-404f-8bfc-e735285bfb89:10.4:16.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room09_uid90",
+      "kind": "wall",
+      "x": 10.4,
+      "y": 16.0,
+      "saveId": "69f2c494-8df0-404f-8bfc-e735285bfb89",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:mana:7e77a6a3-315d-4265-8b02-dd9eb3c4cfeb:16.25:22.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
@@ -404,13 +500,13 @@
       "verified": true
     },
     {
-      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:experience::-13.0:21.0",
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:experience::14.0:11.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
       "kind": "experience",
-      "x": -13.0,
-      "y": 21.0,
-      "saveId": "d2ddc58a-78fa-484d-9930-840420c97ee8",
+      "x": 14.0,
+      "y": 11.0,
+      "saveId": "0a7125ae-2542-4503-b568-2f80871fd596",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
@@ -436,6 +532,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:wall:cc72496e-a833-45bc-a8d8-cdd3482dfbbb:-23.4:15.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
+      "kind": "wall",
+      "x": -23.4,
+      "y": 15.0,
+      "saveId": "cc72496e-a833-45bc-a8d8-cdd3482dfbbb",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:challenge:326326cc-3d5d-452a-98af-65e5c9e81048:-86.0:4.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
@@ -452,13 +564,29 @@
       "verified": true
     },
     {
-      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:experience::14.0:11.0",
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:wall:a6eaffe4-4c64-43af-9fd2-65f1c4a9c0e8:12.6:15.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
+      "kind": "wall",
+      "x": 12.6,
+      "y": 15.0,
+      "saveId": "a6eaffe4-4c64-43af-9fd2-65f1c4a9c0e8",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92:experience::-13.0:21.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
       "kind": "experience",
-      "x": 14.0,
-      "y": 11.0,
-      "saveId": "0a7125ae-2542-4503-b568-2f80871fd596",
+      "x": -13.0,
+      "y": 21.0,
+      "saveId": "d2ddc58a-78fa-484d-9930-840420c97ee8",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
@@ -497,6 +625,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room14_uid97:wall:a51e0b81-8c19-4cbd-a5fa-e095db3a9005:41.6:38.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room14_uid97",
+      "kind": "wall",
+      "x": 41.6,
+      "y": 38.0,
+      "saveId": "a51e0b81-8c19-4cbd-a5fa-e095db3a9005",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
       "source": "game",
       "verified": true
     },
@@ -565,6 +709,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room21_uid108:wall:a8f5d2c9-d1ad-4938-80d7-d87a1077c4e2:8.4:14.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room21_uid108",
+      "kind": "wall",
+      "x": 8.4,
+      "y": 14.0,
+      "saveId": "a8f5d2c9-d1ad-4938-80d7-d87a1077c4e2",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room21_uid108:wall:5ca47261-a8c9-4b7a-a5f2-52c00ff595c0:4.5:19.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room21_uid108",
@@ -593,6 +753,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "The Warrior is at the top of the Tower.",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room23_uid110:wall:4f169ece-18b2-4f34-87a4-1d8b13d9d5ea:28.9:19.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room23_uid110",
+      "kind": "wall",
+      "x": 28.9,
+      "y": 19.0,
+      "saveId": "4f169ece-18b2-4f34-87a4-1d8b13d9d5ea",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -642,6 +818,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room29_uid121:wall:c38de65f-408e-49e9-8a74-2fe6bc086339:6.4:34.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room29_uid121",
+      "kind": "wall",
+      "x": 6.4,
+      "y": 34.0,
+      "saveId": "c38de65f-408e-49e9-8a74-2fe6bc086339",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -904,6 +1096,38 @@
       "verified": true
     },
     {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room41_uid134:wall:78f4679e-6dfb-4cf1-ab26-05f2a0c8ad2a:5.4:4.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room41_uid134",
+      "kind": "wall",
+      "x": 5.4,
+      "y": 4.0,
+      "saveId": "78f4679e-6dfb-4cf1-ab26-05f2a0c8ad2a",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room41_uid134:wall:c58e90d4-52b2-42a4-85f7-9ef07a4e15a3:18.4:4.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room41_uid134",
+      "kind": "wall",
+      "x": 18.4,
+      "y": 4.0,
+      "saveId": "c58e90d4-52b2-42a4-85f7-9ef07a4e15a3",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room42_uid135:wall:5ca47261-a8c9-4b7a-a5f2-52c00ff595c0:110.5:13.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room42_uid135",
@@ -965,6 +1189,38 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "A Lever for the Well",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room43_uid136:wall:884e6f19-6310-4656-b459-9233118d9fc2:25.4:6.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room43_uid136",
+      "kind": "wall",
+      "x": 25.4,
+      "y": 6.0,
+      "saveId": "884e6f19-6310-4656-b459-9233118d9fc2",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room44_uid137:wall:0359f555-59b2-41cf-99b2-b9c970d9500f:17.4:20.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room44_uid137",
+      "kind": "wall",
+      "x": 17.4,
+      "y": 20.0,
+      "saveId": "0359f555-59b2-41cf-99b2-b9c970d9500f",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -1129,22 +1385,6 @@
       "verified": true
     },
     {
-      "id": "World_Biome_01_Streets_Poor_StreetsPoor_Room21_uid59:wall:5ca47261-a8c9-4b7a-a5f2-52c00ff595c0:32.5:-2.0",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoor_Room21_uid59",
-      "kind": "wall",
-      "x": 32.5,
-      "y": -2.0,
-      "saveId": "fedfcbb2-3cf7-421c-9324-c2ff6b7cdac9",
-      "itemId": "",
-      "state": "activated",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Breakable wall",
-      "source": "game",
-      "verified": true
-    },
-    {
       "id": "World_Biome_01_Streets_Poor_StreetsPoor_Room21_uid59:experience::36.0:-2.0",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoor_Room21_uid59",
@@ -1157,6 +1397,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_01_Streets_Poor_StreetsPoor_Room21_uid59:wall:5ca47261-a8c9-4b7a-a5f2-52c00ff595c0:32.5:-2.0",
+      "world": "World_Biome_01_Streets_Poor",
+      "room": "World_Biome_01_Streets_Poor_StreetsPoor_Room21_uid59",
+      "kind": "wall",
+      "x": 32.5,
+      "y": -2.0,
+      "saveId": "fedfcbb2-3cf7-421c-9324-c2ff6b7cdac9",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Breakable wall",
       "source": "game",
       "verified": true
     },
@@ -1253,6 +1509,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Combat room",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_02_InnocentsCemetery_Cemetery2_Room19_uid151:wall:70b52f96-2b15-4aed-86c8-7ecfcb2900e1:134.4:20.0",
+      "world": "World_Biome_02_InnocentsCemetery",
+      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room19_uid151",
+      "kind": "wall",
+      "x": 134.4,
+      "y": 20.0,
+      "saveId": "70b52f96-2b15-4aed-86c8-7ecfcb2900e1",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -1916,6 +2188,38 @@
       "verified": true
     },
     {
+      "id": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_050_uid136:wall:fd2f14cf-9e83-4418-b013-d1b561c1d8b9:42.6:1.0",
+      "world": "World_Biome_02_InnocentsCemetery",
+      "room": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_050_uid136",
+      "kind": "wall",
+      "x": 42.6,
+      "y": 1.0,
+      "saveId": "fd2f14cf-9e83-4418-b013-d1b561c1d8b9",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_050_uid136:wall:8acad802-9992-481e-9471-165321133305:40.4:28.0",
+      "world": "World_Biome_02_InnocentsCemetery",
+      "room": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_050_uid136",
+      "kind": "wall",
+      "x": 40.4,
+      "y": 28.0,
+      "saveId": "8acad802-9992-481e-9471-165321133305",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_070_uid138:upgrade:2dbc4da0-0018-4dcf-abb0-a339d3d3fcca:4.0:1.0",
       "world": "World_Biome_02_InnocentsCemetery",
       "room": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_070_uid138",
@@ -2541,6 +2845,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_03_Catacombs_Catacombs_MVP_Room19_uid128:wall:b5bca931-eedd-46fe-bb71-6a67752b73f8:11.4:1.0",
+      "world": "World_Biome_03_Catacombs",
+      "room": "World_Biome_03_Catacombs_Catacombs_MVP_Room19_uid128",
+      "kind": "wall",
+      "x": 11.4,
+      "y": 1.0,
+      "saveId": "b5bca931-eedd-46fe-bb71-6a67752b73f8",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_03_Catacombs_Catacombs_MVP_Room19_uid128:experience::15.0:1.0",
       "world": "World_Biome_03_Catacombs",
       "room": "World_Biome_03_Catacombs_Catacombs_MVP_Room19_uid128",
@@ -3005,6 +3325,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_010_uid89:wall:1d60c7e0-8578-466d-95c7-741b51fe2756:24.4:2.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_010_uid89",
+      "kind": "wall",
+      "x": 24.4,
+      "y": 2.0,
+      "saveId": "1d60c7e0-8578-466d-95c7-741b51fe2756",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_010_uid89:upgrade:a6d55036-4b3c-47b2-9488-83e8ac3caeb7:60.0:12.0",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_010_uid89",
@@ -3280,6 +3616,54 @@
       "verified": true
     },
     {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102:wall:621bfb4c-c89d-4e69-8dfe-b4f0a26d6fa8:27.4:2.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102",
+      "kind": "wall",
+      "x": 27.4,
+      "y": 2.0,
+      "saveId": "621bfb4c-c89d-4e69-8dfe-b4f0a26d6fa8",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102:wall:453ecf80-b454-4f3d-86c2-9dd37fe9053f:55.6:2.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102",
+      "kind": "wall",
+      "x": 55.6,
+      "y": 2.0,
+      "saveId": "453ecf80-b454-4f3d-86c2-9dd37fe9053f",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102:wall:b0556bbe-17bd-4842-93e6-40277d2da969:15.6:9.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102",
+      "kind": "wall",
+      "x": 15.6,
+      "y": 9.0,
+      "saveId": "b0556bbe-17bd-4842-93e6-40277d2da969",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_080_uid95:experience::21.0:22.0",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_080_uid95",
@@ -3324,6 +3708,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Combat room",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_085_uid108:wall:b76e9de2-6eec-4441-b111-b2b40efa18de:-14.3:35.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_085_uid108",
+      "kind": "wall",
+      "x": -14.3,
+      "y": 35.0,
+      "saveId": "b76e9de2-6eec-4441-b111-b2b40efa18de",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -3425,22 +3825,6 @@
       "symbol": "attack"
     },
     {
-      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101:experience::59.0:20.0",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101",
-      "kind": "experience",
-      "x": 59.0,
-      "y": 20.0,
-      "saveId": "d6d9f1ec-db3f-4bfa-8bac-5229d90aca49",
-      "itemId": "",
-      "state": "activated",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "GPE_DestructibleSourceExperience(Clone)",
-      "source": "game",
-      "verified": true
-    },
-    {
       "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101:wall:5ca47261-a8c9-4b7a-a5f2-52c00ff595c0:68.5:2.0",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101",
@@ -3490,6 +3874,38 @@
       "verified": true
     },
     {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101:experience::59.0:20.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101",
+      "kind": "experience",
+      "x": 59.0,
+      "y": 20.0,
+      "saveId": "d6d9f1ec-db3f-4bfa-8bac-5229d90aca49",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101:wall:26919b50-d772-4154-bc93-9118fc84b757:9.4:22.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101",
+      "kind": "wall",
+      "x": 9.4,
+      "y": 22.0,
+      "saveId": "26919b50-d772-4154-bc93-9118fc84b757",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_140_uid80:wall:5ca47261-a8c9-4b7a-a5f2-52c00ff595c0:6.5:39.0",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_140_uid80",
@@ -3518,6 +3934,38 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_140_uid80:wall:32ac5e46-5e21-4689-bc56-d954aaab3eee:18.6:27.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_140_uid80",
+      "kind": "wall",
+      "x": 18.6,
+      "y": 27.0,
+      "saveId": "32ac5e46-5e21-4689-bc56-d954aaab3eee",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_140_uid80:wall:af13be15-1be3-4731-80b8-3217d0957408:4.4:27.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_140_uid80",
+      "kind": "wall",
+      "x": 4.4,
+      "y": 27.0,
+      "saveId": "af13be15-1be3-4731-80b8-3217d0957408",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -3683,6 +4131,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_220_uid122:experience::5.0:31.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_220_uid122",
+      "kind": "experience",
+      "x": 5.0,
+      "y": 31.0,
+      "saveId": "6a862d82-1aee-4966-a302-8e6713cada13",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_220_uid122:experience::19.0:31.0",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_220_uid122",
@@ -3699,18 +4163,34 @@
       "verified": true
     },
     {
-      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_220_uid122:experience::5.0:31.0",
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_225_uid104:wall:6490e10c-94b2-43ad-977f-fdbdab55c426:50.6:16.0",
       "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_220_uid122",
-      "kind": "experience",
-      "x": 5.0,
-      "y": 31.0,
-      "saveId": "6a862d82-1aee-4966-a302-8e6713cada13",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_225_uid104",
+      "kind": "wall",
+      "x": 50.6,
+      "y": 16.0,
+      "saveId": "6490e10c-94b2-43ad-977f-fdbdab55c426",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "GPE_DestructibleSourceExperience(Clone)",
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_225_uid104:wall:e4a76a03-183c-4837-a045-6463e437b024:58.4:8.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_225_uid104",
+      "kind": "wall",
+      "x": 58.4,
+      "y": 8.0,
+      "saveId": "e4a76a03-183c-4837-a045-6463e437b024",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -3795,6 +4275,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_230_uid138:wall:d0387cf7-aab5-42ef-8851-3e2690251766:16.6:-3.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_230_uid138",
+      "kind": "wall",
+      "x": 16.6,
+      "y": -3.0,
+      "saveId": "d0387cf7-aab5-42ef-8851-3e2690251766",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_230_uid138:wall:5ca47261-a8c9-4b7a-a5f2-52c00ff595c0:25.5:-3.0",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_230_uid138",
@@ -3859,6 +4355,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_235_uid109:wall:471e6162-7312-4d69-ba0f-9fd5197a1ed9:0.6:1.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_235_uid109",
+      "kind": "wall",
+      "x": 0.6,
+      "y": 1.0,
+      "saveId": "471e6162-7312-4d69-ba0f-9fd5197a1ed9",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_235_uid109:weapon:38ac5df9-406b-473f-b295-e1392d5acbf6:17.5:-11.0",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_235_uid109",
@@ -3903,6 +4415,38 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_303_uid134:wall:6263fdb0-2961-4798-ae07-aa98bbdc6851:9.4:118.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_303_uid134",
+      "kind": "wall",
+      "x": 9.4,
+      "y": 118.0,
+      "saveId": "6263fdb0-2961-4798-ae07-aa98bbdc6851",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_05_NotreDame_NotreDame_MVP_Room_303_uid134:wall:c6d865cc-7267-4359-9f58-15be5327c9c1:6.4:118.0",
+      "world": "World_Biome_05_NotreDame",
+      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_303_uid134",
+      "kind": "wall",
+      "x": 6.4,
+      "y": 118.0,
+      "saveId": "c6d865cc-7267-4359-9f58-15be5327c9c1",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -4132,6 +4676,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_02_uid247:wall:36ad9c43-b31b-4159-8bf0-d7f26a22786c:7.4:21.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_02_uid247",
+      "kind": "wall",
+      "x": 7.4,
+      "y": 21.0,
+      "saveId": "36ad9c43-b31b-4159-8bf0-d7f26a22786c",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_06_MainHall_MainHall_MVP_Room_02_uid247:experience::38.0:25.0",
       "world": "World_Biome_06_MainHall",
       "room": "World_Biome_06_MainHall_MainHall_MVP_Room_02_uid247",
@@ -4180,6 +4740,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_030_uid201:wall:19219ffd-49c0-4b5d-8db8-93517beee429:35.4:1.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_030_uid201",
+      "kind": "wall",
+      "x": 35.4,
+      "y": 1.0,
+      "saveId": "19219ffd-49c0-4b5d-8db8-93517beee429",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_06_MainHall_MainHall_MVP_Room_031_uid232:relic:38ac5df9-406b-473f-b295-e1392d5acbf6:3.0:5.0",
       "world": "World_Biome_06_MainHall",
       "room": "World_Biome_06_MainHall_MainHall_MVP_Room_031_uid232",
@@ -4192,22 +4768,6 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Banshee's Wail",
-      "source": "game",
-      "verified": true
-    },
-    {
-      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:experience::39.0:38.0",
-      "world": "World_Biome_06_MainHall",
-      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
-      "kind": "experience",
-      "x": 39.0,
-      "y": 38.0,
-      "saveId": "e1d04810-1218-4d6e-9c0c-151e4fef824e",
-      "itemId": "",
-      "state": "activated",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "GPE_DestructibleSourceExperience(Clone)",
       "source": "game",
       "verified": true
     },
@@ -4228,18 +4788,50 @@
       "verified": true
     },
     {
-      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:experience::43.0:22.0",
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:wall:f0096022-525f-4c00-b099-d1cc4ceaf364:7.4:34.0",
       "world": "World_Biome_06_MainHall",
       "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
-      "kind": "experience",
-      "x": 43.0,
-      "y": 22.0,
-      "saveId": "03b3fbdd-a0b7-4297-8724-58fd16a3fb48",
+      "kind": "wall",
+      "x": 7.4,
+      "y": 34.0,
+      "saveId": "f0096022-525f-4c00-b099-d1cc4ceaf364",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "GPE_DestructibleSourceExperience(Clone)",
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:wall:4471c4d2-c56e-4379-a8b2-60e8f218becd:39.6:-12.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
+      "kind": "wall",
+      "x": 39.6,
+      "y": -12.0,
+      "saveId": "4471c4d2-c56e-4379-a8b2-60e8f218becd",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:wall:b6ecef76-13fd-432d-874e-493acd70a0f7:40.6:45.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
+      "kind": "wall",
+      "x": 40.6,
+      "y": 45.0,
+      "saveId": "b6ecef76-13fd-432d-874e-493acd70a0f7",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
       "source": "game",
       "verified": true
     },
@@ -4251,6 +4843,22 @@
       "x": 3.0,
       "y": 66.0,
       "saveId": "f17a382c-62cd-4024-bae2-44b0de9d9350",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:experience::11.0:-12.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
+      "kind": "experience",
+      "x": 11.0,
+      "y": -12.0,
+      "saveId": "61b3c330-2f53-480d-8ebf-a41d98f9c73e",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
@@ -4276,13 +4884,29 @@
       "verified": true
     },
     {
-      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:experience::11.0:-12.0",
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:experience::43.0:22.0",
       "world": "World_Biome_06_MainHall",
       "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
       "kind": "experience",
-      "x": 11.0,
-      "y": -12.0,
-      "saveId": "61b3c330-2f53-480d-8ebf-a41d98f9c73e",
+      "x": 43.0,
+      "y": 22.0,
+      "saveId": "03b3fbdd-a0b7-4297-8724-58fd16a3fb48",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248:experience::39.0:38.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
+      "kind": "experience",
+      "x": 39.0,
+      "y": 38.0,
+      "saveId": "e1d04810-1218-4d6e-9c0c-151e4fef824e",
       "itemId": "",
       "state": "activated",
       "secretIndex": -1,
@@ -4320,6 +4944,38 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Artist hides in the Main Hall",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_051_uid240:wall:51254cea-f419-460d-a4f5-41fa7a131365:26.4:1.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_051_uid240",
+      "kind": "wall",
+      "x": 26.4,
+      "y": 1.0,
+      "saveId": "51254cea-f419-460d-a4f5-41fa7a131365",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_051_uid240:wall:a88e4898-b024-47a5-a111-a827d5c27361:32.6:1.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_051_uid240",
+      "kind": "wall",
+      "x": 32.6,
+      "y": 1.0,
+      "saveId": "a88e4898-b024-47a5-a111-a827d5c27361",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
       "source": "game",
       "verified": true
     },
@@ -4904,6 +5560,38 @@
       "verified": true
     },
     {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_560_uid196:wall:2494cfe8-f42d-4e77-9d33-f2043317914e:24.1:1.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_560_uid196",
+      "kind": "wall",
+      "x": 24.1,
+      "y": 1.0,
+      "saveId": "2494cfe8-f42d-4e77-9d33-f2043317914e",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_560_uid196:wall:64a495f3-1f71-4eba-9b03-5b060961aa92:20.6:-10.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_560_uid196",
+      "kind": "wall",
+      "x": 20.6,
+      "y": -10.0,
+      "saveId": "64a495f3-1f71-4eba-9b03-5b060961aa92",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_06_MainHall_MainHall_MVP_Room_560_uid196:experience::32.5:7.0",
       "world": "World_Biome_06_MainHall",
       "room": "World_Biome_06_MainHall_MainHall_MVP_Room_560_uid196",
@@ -4932,6 +5620,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_UpgradeCollectibleMana",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_06_MainHall_MainHall_MVP_Room_562_uid236:wall:b2c23fcf-dc77-4288-8a5c-0843e22e212c:9.4:13.0",
+      "world": "World_Biome_06_MainHall",
+      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_562_uid236",
+      "kind": "wall",
+      "x": 9.4,
+      "y": 13.0,
+      "saveId": "b2c23fcf-dc77-4288-8a5c-0843e22e212c",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -5044,6 +5748,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "GPE_DestructibleSourceExperience(Clone)",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_08_Library_Library_MVP_Room_03_uid96:wall:e613211e-835c-48ab-a430-e56acd50f957:22.4:20.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_03_uid96",
+      "kind": "wall",
+      "x": 22.4,
+      "y": 20.0,
+      "saveId": "e613211e-835c-48ab-a430-e56acd50f957",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -5208,6 +5928,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_08_Library_Library_MVP_Room_10_uid103:wall:3353689b-e970-4134-869a-bc038a7dc97a:28.4:3.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_10_uid103",
+      "kind": "wall",
+      "x": 28.4,
+      "y": 3.0,
+      "saveId": "3353689b-e970-4134-869a-bc038a7dc97a",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_08_Library_Library_MVP_Room_10_uid103:experience::31.0:19.0",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_10_uid103",
@@ -5272,6 +6008,38 @@
       "verified": true
     },
     {
+      "id": "World_Biome_08_Library_Library_MVP_Room_13_uid106:wall:6034e53a-81a6-47fc-9033-09976e87a203:19.6:1.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_13_uid106",
+      "kind": "wall",
+      "x": 19.6,
+      "y": 1.0,
+      "saveId": "6034e53a-81a6-47fc-9033-09976e87a203",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_08_Library_Library_MVP_Room_13_uid106:wall:4008c58d-9ad4-45a7-913f-5d9ba80e1446:31.6:1.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_13_uid106",
+      "kind": "wall",
+      "x": 31.6,
+      "y": 1.0,
+      "saveId": "4008c58d-9ad4-45a7-913f-5d9ba80e1446",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_08_Library_Library_MVP_Room_13_uid106:relic:38ac5df9-406b-473f-b295-e1392d5acbf6:43.0:1.0",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_13_uid106",
@@ -5284,6 +6052,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Revenant's Shard",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_08_Library_Library_MVP_Room_14_uid107:wall:d817242f-9739-4b4b-a700-07bbb19f37b8:13.6:1.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_14_uid107",
+      "kind": "wall",
+      "x": 13.6,
+      "y": 1.0,
+      "saveId": "d817242f-9739-4b4b-a700-07bbb19f37b8",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
       "source": "game",
       "verified": true
     },
@@ -5304,6 +6088,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_08_Library_Library_MVP_Room_15_uid108:wall:be7fa3b9-0dd9-4499-9c87-8137240b8915:6.6:1.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_15_uid108",
+      "kind": "wall",
+      "x": 6.6,
+      "y": 1.0,
+      "saveId": "be7fa3b9-0dd9-4499-9c87-8137240b8915",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_08_Library_Library_MVP_Room_15_uid108:lore:20.87:1.0",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_15_uid108",
@@ -5316,6 +6116,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Lore",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_08_Library_Library_MVP_Room_15_uid108:wall:ea096a1d-70f4-4e55-b5bf-8943bc977e0f:16.6:1.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_15_uid108",
+      "kind": "wall",
+      "x": 16.6,
+      "y": 1.0,
+      "saveId": "ea096a1d-70f4-4e55-b5bf-8943bc977e0f",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
       "source": "game",
       "verified": true
     },
@@ -5400,6 +6216,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_08_Library_Library_MVP_Room_18_uid111:wall:5ec6fc58-0c20-4000-97ea-a4032ef9ee59:17.6:24.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_18_uid111",
+      "kind": "wall",
+      "x": 17.6,
+      "y": 24.0,
+      "saveId": "5ec6fc58-0c20-4000-97ea-a4032ef9ee59",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the east",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_08_Library_Library_MVP_Room_18_uid111:lore:12.44:24.01",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_18_uid111",
@@ -5476,6 +6308,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Breakable wall",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_08_Library_Library_MVP_Room_21_uid116:wall:d2cadd68-0a60-4284-bc39-bbdedd2bb24b:16.4:4.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_21_uid116",
+      "kind": "wall",
+      "x": 16.4,
+      "y": 4.0,
+      "saveId": "d2cadd68-0a60-4284-bc39-bbdedd2bb24b",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -5604,6 +6452,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Lich's Mark",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_08_Library_Library_MVP_Room_31_uid127:wall:888807de-7820-4695-8e54-94811476e662:14.4:2.0",
+      "world": "World_Biome_08_Library",
+      "room": "World_Biome_08_Library_Library_MVP_Room_31_uid127",
+      "kind": "wall",
+      "x": 14.4,
+      "y": 2.0,
+      "saveId": "888807de-7820-4695-8e54-94811476e662",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -5881,6 +6745,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_09_ClockTower_ClockTower_MVP_Room41_uid141:wall:6d349215-8ab8-4810-9f21-613d5a0d38ca:29.73:1.0",
+      "world": "World_Biome_09_ClockTower",
+      "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room41_uid141",
+      "kind": "wall",
+      "x": 29.73,
+      "y": 1.0,
+      "saveId": "6d349215-8ab8-4810-9f21-613d5a0d38ca",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_09_ClockTower_ClockTower_MVP_Room41_uid141:experience::17.0:46.0",
       "world": "World_Biome_09_ClockTower",
       "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room41_uid141",
@@ -5957,6 +6837,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Lore",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_09_ClockTower_ClockTower_MVP_Room43_uid145:wall:9f4bf46b-35ed-4a77-8725-b3de1abb9cc3:40.4:9.0",
+      "world": "World_Biome_09_ClockTower",
+      "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room43_uid145",
+      "kind": "wall",
+      "x": 40.4,
+      "y": 9.0,
+      "saveId": "9f4bf46b-35ed-4a77-8725-b3de1abb9cc3",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -6134,6 +7030,22 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Breakable wall",
+      "source": "game",
+      "verified": true
+    },
+    {
+      "id": "World_Biome_09_ClockTower_ClockTower_MVP_Room55_uid159:wall:402d5527-ae2c-4480-aef3-3790477766fc:8.4:20.0",
+      "world": "World_Biome_09_ClockTower",
+      "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room55_uid159",
+      "kind": "wall",
+      "x": 8.4,
+      "y": 20.0,
+      "saveId": "402d5527-ae2c-4480-aef3-3790477766fc",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
       "source": "game",
       "verified": true
     },
@@ -6911,6 +7823,22 @@
       "verified": true
     },
     {
+      "id": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_33_uid133:wall:b16308ba-66bb-4374-820b-0d45870ea2bf:8.4:1.0",
+      "world": "World_Biome_10_HallOfMirrors",
+      "room": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_33_uid133",
+      "kind": "wall",
+      "x": 8.4,
+      "y": 1.0,
+      "saveId": "b16308ba-66bb-4374-820b-0d45870ea2bf",
+      "itemId": "",
+      "state": "activated",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Break from the west",
+      "source": "game",
+      "verified": true
+    },
+    {
       "id": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_34_uid134:experience::2.0:21.0",
       "world": "World_Biome_10_HallOfMirrors",
       "room": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_34_uid134",
@@ -7235,38 +8163,6 @@
       "verified": true
     },
     {
-      "id": "reference:192850",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room43_uid136",
-      "kind": "wall",
-      "x": 24.946,
-      "y": 7.5875,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:192870",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room41_uid134",
-      "kind": "wall",
-      "x": 5.0397,
-      "y": 5.4306,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:192894",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room29_uid121",
@@ -7299,38 +8195,6 @@
       "verified": true
     },
     {
-      "id": "reference:192918",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room29_uid121",
-      "kind": "wall",
-      "x": 5.6539,
-      "y": 35.9634,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:193054",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room02_uid84",
-      "kind": "wall",
-      "x": 23.0221,
-      "y": 5.5927,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:193064",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room02_uid84",
@@ -7359,22 +8223,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:193082",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room05_uid85",
-      "kind": "wall",
-      "x": 29.607,
-      "y": 19.0843,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -7439,22 +8287,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:194272",
-      "world": "World_Biome_03_Catacombs",
-      "room": "World_Biome_03_Catacombs_Catacombs_MVP_Room19_uid128",
-      "kind": "wall",
-      "x": 12.5382,
-      "y": 0.8654,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
       "source": "reference",
       "verified": true
     },
@@ -7529,14 +8361,15 @@
       "kind": "challenge",
       "x": 22.8309,
       "y": 8.3709,
-      "saveId": "",
+      "saveId": "f8e2a7c1-0825-40f4-97d6-34e6bc34f413",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 1
     },
     {
       "id": "reference:194455",
@@ -7699,22 +8532,6 @@
       "verified": true
     },
     {
-      "id": "reference:195168",
-      "world": "World_Biome_06_MainHall",
-      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
-      "kind": "wall",
-      "x": 7.8216,
-      "y": 33.8978,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:195169",
       "world": "World_Biome_06_MainHall",
       "room": "World_Biome_06_MainHall_MainHall_MVP_Room_1903_uid207",
@@ -7727,22 +8544,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195174",
-      "world": "World_Biome_06_MainHall",
-      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_03_uid248",
-      "kind": "wall",
-      "x": 40.9858,
-      "y": 45.2236,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -7801,30 +8602,15 @@
       "kind": "challenge",
       "x": 19.6001,
       "y": 0.8725,
-      "saveId": "",
+      "saveId": "89d6c8ee-5c5f-4e3e-92d8-47f9177ea684",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195199",
-      "world": "World_Biome_06_MainHall",
-      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_030_uid201",
-      "kind": "wall",
-      "x": 34.0265,
-      "y": 1.1187,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 1
     },
     {
       "id": "reference:195200",
@@ -7841,22 +8627,6 @@
       "name": "Illusory Wall",
       "source": "reference",
       "verified": true
-    },
-    {
-      "id": "reference:195213",
-      "world": "World_Biome_06_MainHall",
-      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_14_uid259",
-      "kind": "wall",
-      "x": -8.6724,
-      "y": 2.0049,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": false
     },
     {
       "id": "reference:195217",
@@ -7903,22 +8673,6 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195226",
-      "world": "World_Biome_06_MainHall",
-      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_560_uid196",
-      "kind": "wall",
-      "x": 25.5541,
-      "y": 1.808,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -8003,38 +8757,6 @@
       "verified": true
     },
     {
-      "id": "reference:195298",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
-      "kind": "wall",
-      "x": 12.3412,
-      "y": 15.1784,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195304",
-      "world": "World_Biome_09_ClockTower",
-      "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room41_uid141",
-      "kind": "wall",
-      "x": 30.2057,
-      "y": 0.6082,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:195317",
       "world": "World_Biome_09_ClockTower",
       "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room41_uid141",
@@ -8057,14 +8779,15 @@
       "kind": "challenge",
       "x": 24.6265,
       "y": 7.0232,
-      "saveId": "",
+      "saveId": "c9ef1f4d-0821-4a47-b08a-710a322c3767",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 1
     },
     {
       "id": "reference:195327",
@@ -8095,54 +8818,6 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": false
-    },
-    {
-      "id": "reference:195332",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room43_uid136",
-      "kind": "wall",
-      "x": 73.0267,
-      "y": 41.588,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": false
-    },
-    {
-      "id": "reference:195354",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room43_uid136",
-      "kind": "challenge",
-      "x": 16.4904,
-      "y": 30.9373,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Combat Room",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195360",
-      "world": "World_Biome_02_InnocentsCemetery",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room41_uid131",
-      "kind": "wall",
-      "x": 54.2105,
-      "y": 16.2299,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
       "source": "reference",
       "verified": false
     },
@@ -8191,22 +8866,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195443",
-      "world": "World_Biome_02_InnocentsCemetery",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room19_uid151",
-      "kind": "wall",
-      "x": 134.9694,
-      "y": 20.7153,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
       "source": "reference",
       "verified": true
     },
@@ -8419,38 +9078,6 @@
       "verified": true
     },
     {
-      "id": "reference:195661",
-      "world": "World_Biome_02_InnocentsCemetery",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_050_uid136",
-      "kind": "wall",
-      "x": 40.7607,
-      "y": 27.8858,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195662",
-      "world": "World_Biome_02_InnocentsCemetery",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room22_uid110",
-      "kind": "challenge",
-      "x": 12.4249,
-      "y": 29.7871,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Combat Room",
-      "source": "reference",
-      "verified": false
-    },
-    {
       "id": "reference:195667",
       "world": "World_Biome_09_ClockTower",
       "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room41_uid141",
@@ -8515,22 +9142,6 @@
       "verified": true
     },
     {
-      "id": "reference:195721",
-      "world": "World_Biome_09_ClockTower",
-      "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room43_uid145",
-      "kind": "wall",
-      "x": 40.6978,
-      "y": 10.428,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:195741",
       "world": "World_Biome_01_Streets_Poor",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
@@ -8569,46 +9180,15 @@
       "kind": "challenge",
       "x": 25.2927,
       "y": 5.3623,
-      "saveId": "",
+      "saveId": "c9154ee7-94f1-43ff-b47b-26458ac3c651",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195770",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room09_uid90",
-      "kind": "wall",
-      "x": 12.9554,
-      "y": 16.7617,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195788",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
-      "kind": "wall",
-      "x": 45.4088,
-      "y": 34.5955,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 2
     },
     {
       "id": "reference:195792",
@@ -8623,22 +9203,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195822",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
-      "kind": "wall",
-      "x": 61.2423,
-      "y": 71.2178,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
       "source": "reference",
       "verified": true
     },
@@ -8687,22 +9251,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:195883",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room14_uid97",
-      "kind": "wall",
-      "x": 42.9622,
-      "y": 37.2404,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -8771,22 +9319,6 @@
       "verified": true
     },
     {
-      "id": "reference:195974",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
-      "kind": "challenge",
-      "x": 107.425,
-      "y": 5.1011,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Combat Room",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:195999",
       "world": "World_Biome_06_MainHall",
       "room": "World_Biome_06_MainHall_MainHall_MVP_Room_18_uid263",
@@ -8801,22 +9333,6 @@
       "name": "Combat Room",
       "source": "reference",
       "verified": false
-    },
-    {
-      "id": "reference:196009",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room05_uid85",
-      "kind": "wall",
-      "x": 58.3726,
-      "y": 19.2481,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
     },
     {
       "id": "reference:196038",
@@ -8943,22 +9459,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:196073",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room23_uid110",
-      "kind": "wall",
-      "x": 29.2711,
-      "y": 20.4771,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
       "source": "reference",
       "verified": true
     },
@@ -9107,22 +9607,6 @@
       "verified": false
     },
     {
-      "id": "reference:196124",
-      "world": "World_Biome_08_Library",
-      "room": "World_Biome_08_Library_Library_MVP_Room_03_uid96",
-      "kind": "wall",
-      "x": 21.7604,
-      "y": 20.9757,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:196131",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_30_uid125",
@@ -9167,22 +9651,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:196149",
-      "world": "World_Biome_08_Library",
-      "room": "World_Biome_08_Library_Library_MVP_Room_10_uid103",
-      "kind": "wall",
-      "x": 28.7212,
-      "y": 3.7283,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
       "source": "reference",
       "verified": true
     },
@@ -9429,22 +9897,6 @@
       "verified": true
     },
     {
-      "id": "reference:196442",
-      "world": "World_Biome_08_Library",
-      "room": "World_Biome_08_Library_Library_MVP_Room_15_uid108",
-      "kind": "wall",
-      "x": 17.4876,
-      "y": 1.8951,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:196449",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_15_uid108",
@@ -9477,22 +9929,6 @@
       "verified": false
     },
     {
-      "id": "reference:196466",
-      "world": "World_Biome_08_Library",
-      "room": "World_Biome_08_Library_Library_MVP_Room_11_uid104",
-      "kind": "wall",
-      "x": 14.3907,
-      "y": 15.9546,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": false
-    },
-    {
       "id": "reference:196468",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_13_uid106",
@@ -9521,38 +9957,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Illusory Wall",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:196484",
-      "world": "World_Biome_08_Library",
-      "room": "World_Biome_08_Library_Library_MVP_Room_13_uid106",
-      "kind": "wall",
-      "x": 33.1276,
-      "y": 1.941,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:196512",
-      "world": "World_Biome_08_Library",
-      "room": "World_Biome_08_Library_Library_MVP_Room_14_uid107",
-      "kind": "wall",
-      "x": 14.0386,
-      "y": 1.7108,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -9655,22 +10059,6 @@
       "verified": true
     },
     {
-      "id": "reference:196551",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_010_uid89",
-      "kind": "wall",
-      "x": 24.4605,
-      "y": 2.5094,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:196561",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_06_uid99",
@@ -9719,22 +10107,6 @@
       "verified": true
     },
     {
-      "id": "reference:196594",
-      "world": "World_Biome_08_Library",
-      "room": "World_Biome_08_Library_Library_MVP_Room_18_uid111",
-      "kind": "wall",
-      "x": 16.9139,
-      "y": 25.0114,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:196600",
       "world": "World_Biome_08_Library",
       "room": "World_Biome_08_Library_Library_MVP_Room_36_LisaLab_uid138",
@@ -9747,22 +10119,6 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Lore",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:196602",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_666_uid112",
-      "kind": "wall",
-      "x": 96.4988,
-      "y": 27.5281,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -9795,22 +10151,6 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Great Organ",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:196614",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_667_uid146",
-      "kind": "wall",
-      "x": 1.4353,
-      "y": 19.4336,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -9911,22 +10251,6 @@
       "verified": true
     },
     {
-      "id": "reference:196726",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101",
-      "kind": "wall",
-      "x": 10.0015,
-      "y": 21.8867,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:196728",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_135_uid101",
@@ -9943,22 +10267,6 @@
       "verified": true
     },
     {
-      "id": "reference:196748",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102",
-      "kind": "wall",
-      "x": 20.3208,
-      "y": 9.8682,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:196757",
       "world": "World_Biome_05_NotreDame",
       "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102",
@@ -9971,22 +10279,6 @@
       "secretIndex": -1,
       "progressKeys": [],
       "name": "Lore",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:196760",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_075_uid102",
-      "kind": "wall",
-      "x": 55.3879,
-      "y": 2.5914,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
       "source": "reference",
       "verified": true
     },
@@ -10093,14 +10385,32 @@
       "kind": "challenge",
       "x": 77.6534,
       "y": 20.2017,
-      "saveId": "",
+      "saveId": "ef2b7cd4-baa4-47bd-8cb4-bec1bd1f98a5",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 1
+    },
+    {
+      "id": "reference:196908",
+      "world": "World_Biome_10_HallOfMirrors",
+      "room": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_40_uid143",
+      "kind": "challenge",
+      "x": 77.897,
+      "y": 6.9088,
+      "saveId": "d537d559-0be1-4644-b59f-8400f8ad0158",
+      "itemId": "",
+      "state": "scripted",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Combat room",
+      "source": "reference",
+      "verified": true,
+      "finalStep": 1
     },
     {
       "id": "reference:196909",
@@ -10109,14 +10419,32 @@
       "kind": "challenge",
       "x": 18.9576,
       "y": 19.3046,
-      "saveId": "",
+      "saveId": "7c993466-5f26-4bd9-984b-9d52a375e45f",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 4
+    },
+    {
+      "id": "reference:196911",
+      "world": "World_Biome_10_HallOfMirrors",
+      "room": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_40_uid143",
+      "kind": "challenge",
+      "x": 18.7953,
+      "y": 6.4195,
+      "saveId": "4c024cef-bd65-468b-b4cf-569a4ce555ce",
+      "itemId": "",
+      "state": "scripted",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Combat room",
+      "source": "reference",
+      "verified": true,
+      "finalStep": 1
     },
     {
       "id": "reference:196952",
@@ -10149,6 +10477,23 @@
       "name": "Illusory Wall",
       "source": "reference",
       "verified": true
+    },
+    {
+      "id": "reference:197009",
+      "world": "World_Biome_09_ClockTower",
+      "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room25_uid124",
+      "kind": "challenge",
+      "x": 29.7893,
+      "y": 20.5411,
+      "saveId": "81718905-ff3e-402c-89e6-24e12d5a420f",
+      "itemId": "",
+      "state": "scripted",
+      "secretIndex": -1,
+      "progressKeys": [],
+      "name": "Combat room",
+      "source": "reference",
+      "verified": true,
+      "finalStep": 2
     },
     {
       "id": "reference:197013",
@@ -10199,22 +10544,6 @@
       "verified": true
     },
     {
-      "id": "reference:197018",
-      "world": "World_Biome_09_ClockTower",
-      "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room55_uid159",
-      "kind": "wall",
-      "x": 7.1466,
-      "y": 20.1122,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:197023",
       "world": "World_Biome_09_ClockTower",
       "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room06_uid104",
@@ -10245,38 +10574,6 @@
       "name": "Break from the east",
       "source": "reference",
       "verified": true
-    },
-    {
-      "id": "reference:197036",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room44_uid137",
-      "kind": "wall",
-      "x": 18.6818,
-      "y": 21.104,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:197038",
-      "world": "World_Biome_01_Streets_Poor",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
-      "kind": "challenge",
-      "x": 34.9723,
-      "y": 21.0773,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Combat Room",
-      "source": "reference",
-      "verified": false
     },
     {
       "id": "reference:197059",
@@ -10317,14 +10614,15 @@
       "kind": "challenge",
       "x": 11.9956,
       "y": 11.2122,
-      "saveId": "",
+      "saveId": "81973133-c01c-473f-b6bd-ac3e8a48b1fa",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 2
     },
     {
       "id": "reference:197077",
@@ -10397,30 +10695,15 @@
       "kind": "challenge",
       "x": 12.8893,
       "y": 10.33,
-      "saveId": "",
+      "saveId": "2e4b2548-1b86-4886-a963-550584d878df",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:197117",
-      "world": "World_Biome_10_HallOfMirrors",
-      "room": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_33_uid133",
-      "kind": "wall",
-      "x": 6.7695,
-      "y": 1.0295,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
-      "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 1
     },
     {
       "id": "reference:197123",
@@ -10553,38 +10836,6 @@
       "verified": true
     },
     {
-      "id": "reference:197160",
-      "world": "World_Biome_02_InnocentsCemetery",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room34_uid122",
-      "kind": "challenge",
-      "x": 12.727,
-      "y": -8.6924,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Combat Room",
-      "source": "reference",
-      "verified": false
-    },
-    {
-      "id": "reference:197171",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_045_uid110",
-      "kind": "wall",
-      "x": 74.1535,
-      "y": 23.3582,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
-    },
-    {
       "id": "reference:197180",
       "world": "World_Biome_02_InnocentsCemetery",
       "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room41_uid131",
@@ -10629,38 +10880,6 @@
       "secretIndex": 0,
       "progressKeys": [],
       "name": "Hidden area",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:197195",
-      "world": "World_Biome_02_InnocentsCemetery",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery_MVP_Room_050_uid136",
-      "kind": "wall",
-      "x": 42.6691,
-      "y": 2.342,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the east",
-      "source": "reference",
-      "verified": true
-    },
-    {
-      "id": "reference:197204",
-      "world": "World_Biome_05_NotreDame",
-      "room": "World_Biome_05_NotreDame_NotreDame_MVP_Room_035_uid123",
-      "kind": "wall",
-      "x": 57.5716,
-      "y": 21.7234,
-      "saveId": "",
-      "itemId": "",
-      "state": "unknown",
-      "secretIndex": -1,
-      "progressKeys": [],
-      "name": "Break from the west",
       "source": "reference",
       "verified": true
     },
@@ -10895,14 +11114,15 @@
       "kind": "challenge",
       "x": 25.3382,
       "y": 8.5989,
-      "saveId": "",
+      "saveId": "7c13dcd7-e777-4409-a85b-1bc660fe9029",
       "itemId": "",
-      "state": "unknown",
+      "state": "scripted",
       "secretIndex": -1,
       "progressKeys": [],
-      "name": "Combat Room",
+      "name": "Combat room",
       "source": "reference",
-      "verified": true
+      "verified": true,
+      "finalStep": 1
     },
     {
       "id": "reference:197436",
@@ -11178,53 +11398,161 @@
     }
   ],
   "items": {
-    "LifeDrain": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Succubus",
-      "name": "Life Drain"
-    },
-    "Charm_ParryGiveMana": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_28",
-      "name": "Grim Token"
-    },
-    "GlassArmor": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Arthur",
-      "name": "Stained-Glass Shield"
-    },
-    "WeaponFistTier1": {
+    "WeaponAndShieldTier2": {
       "kind": "weapon",
       "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Fist_Tier1",
-      "name": "Cestus"
+      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier2",
+      "name": "Fleuret and Tower Shield"
     },
-    "RageIncarnation": {
+    "LaserScytheSlash": {
       "kind": "arcana",
       "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Doppelganger",
-      "name": "Absolution"
+      "iconName": "T_UI_Items_Spells_Atlas_Death",
+      "name": "Soul Harvest"
     },
-    "VaniaLight": {
+    "WeaponWhipTier4": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_Whip_Tier4",
+      "name": "Vampire Killer"
+    },
+    "Charm_KillMobRevengeHeal": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_17",
+      "name": "Wraith's Tear"
+    },
+    "MammonKeyCrossFire": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_43",
+      "name": "Oozing Eye"
+    },
+    "WeaponTwoHandedTier3": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_2H_Tier3",
+      "name": "Durandal"
+    },
+    "WeaponAndShield": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponAndShield"
+    },
+    "DoubleJump": {
       "kind": "ability",
       "iconGuid": "c3b03f3ba25cd4c4ea04a936f913539e",
-      "iconName": "PlayerStatus_VaniaIcons_Light",
-      "name": "Holy Light"
+      "iconName": "PlayerStatus_VaniaIcons_DoubleJump",
+      "name": "Double Jump"
     },
-    "FreezingMist": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Ferryman",
-      "name": "Freezing Path"
+    "WeaponTwoHandedTier4": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_2H_Tier4",
+      "name": "Excalibur"
     },
-    "WhipPendulum": {
-      "kind": "ability",
-      "iconGuid": "c3b03f3ba25cd4c4ea04a936f913539e",
-      "iconName": "PlayerStatus_VaniaIcons_Whip",
-      "name": "Arcane Whip"
+    "WeaponWhip": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponWhip"
+    },
+    "WeaponDualWieldTier4": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier4",
+      "name": "War and Famine"
+    },
+    "WeaponFistBase": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponFistBase"
+    },
+    "WeaponWhipTier1": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_Whip_Tier1",
+      "name": "Whip"
+    },
+    "CatacombsGateKeyLeon": {
+      "kind": "keepsake",
+      "iconGuid": "8feb95cfd62581640b7f0bb6e040a2f8",
+      "iconName": "T_UI_Progress_QuestItem_LeonKey",
+      "name": "The Fallen's Key"
+    },
+    "CatacombsGateKeyMedusa": {
+      "kind": "keepsake",
+      "iconGuid": "4455858d4491fcc4c83e358e20f0b313",
+      "iconName": "T_UI_Progress_QuestItem_MedusaKey",
+      "name": "The Prophetess's Key"
+    },
+    "CatacombsGateKeyJeanne": {
+      "kind": "keepsake",
+      "iconGuid": "76bce748e7635b64ea157c21ed721cf9",
+      "iconName": "T_UI_Progress_QuestItem_JeanneKey",
+      "name": "The Warrior's Key"
+    },
+    "NotreDameKey": {
+      "kind": "keepsake",
+      "iconGuid": "e876c3df6c74a3244b80992fdfeef0e8",
+      "iconName": "T_UI_Progress_QuestItem_Brush",
+      "name": "Brauner's Paintbrush"
+    },
+    "FerrymanCompletionKey": {
+      "kind": "keepsake",
+      "iconGuid": "45019ea1b90b39045b1f19c4a7958573",
+      "iconName": "T_UI_Progress_QuestItem_Obol",
+      "name": "Ferryman's Obol"
+    },
+    "Charm_NerfDmgOnLowMana": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_7",
+      "name": "Midnight Tear"
+    },
+    "DEPRECATED_Charm_BoostManaOnDmgLowLife": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_31",
+      "name": "Soul Fragment"
+    },
+    "Clue_Eleanor_KneelDown": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Kneeling is the Way"
+    },
+    "Clue_Eleanor_SealsLocation": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "A Sketch from Talos"
+    },
+    "Clue_Eleanor_TrueWay": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "The Reflection Deceives"
+    },
+    "Clue_Eleanor_Escaping": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Eleanor Flees to the Cemetary"
+    },
+    "Charm_BoostDamageAfterParry": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_25",
+      "name": "Cursed Coin"
+    },
+    "WeaponSpearTier4": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_Spear_Tier4",
+      "name": "Chauve-Souris"
     },
     "PocketMirror": {
       "kind": "arcana",
@@ -11232,17 +11560,59 @@
       "iconName": "T_UI_Items_Spells_Atlas_Eleanor",
       "name": "Mirror Walk"
     },
-    "WeaponSpear": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponSpear"
+    "Charm_BoostSpeedAfterSave": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_0",
+      "name": "Sand Charm"
     },
-    "WeaponTwoHandedBase": {
+    "CursedFireBall": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Rose",
+      "name": "Cursed Flame"
+    },
+    "WeaponDualWieldTier2": {
       "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponTwoHandedBase"
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier2",
+      "name": "Rapiers"
+    },
+    "LightCrash": {
+      "kind": "ability",
+      "iconGuid": "c3b03f3ba25cd4c4ea04a936f913539e",
+      "iconName": "PlayerStatus_VaniaIcons_Stomp",
+      "name": "Smash"
+    },
+    "Charm_ParryGiveMana": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_28",
+      "name": "Grim Token"
+    },
+    "GiantFist": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Talos",
+      "name": "Fist of Talos"
+    },
+    "Charm_KillMobBoostDamageInflicted": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_40",
+      "name": "Necro Charm"
+    },
+    "GlassArmor": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Arthur",
+      "name": "Stained-Glass Shield"
+    },
+    "BloodSpikes": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Carmilla",
+      "name": "Blood Spikes"
     },
     "InvocationStone": {
       "kind": "arcana",
@@ -11250,11 +11620,113 @@
       "iconName": "T_UI_Items_Spells_Atlas_Brauner",
       "name": "Masterpiece"
     },
-    "Charm_TankOneHit": {
+    "WeaponOneHandedTier1": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier1",
+      "name": "Longsword"
+    },
+    "WeaponAndShieldTier3": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier3",
+      "name": "Arondight and Lancelot's Shield"
+    },
+    "Charm_RevealSecret": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_44",
-      "name": "Family's Grace"
+      "iconName": "CharmsIcons_6",
+      "name": "Gloomstone"
+    },
+    "Charm_GetManaFromDmgReceived": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_14",
+      "name": "Banshee's Wail"
+    },
+    "Clue_Arthur_ExcaliburStele": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Feat of Strength"
+    },
+    "WeaponDualWieldTier1": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier1",
+      "name": "Pair of Longswords"
+    },
+    "Charm_InvulnerabilityAfterSave": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_39",
+      "name": "Eldritch Talisman"
+    },
+    "WeaponOneHandedTier3": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier3",
+      "name": "Joyeuse"
+    },
+    "WeaponOneHandedTier2": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier2",
+      "name": "Bastard sword"
+    },
+    "Charm_BoostSpeedLowMana": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_32",
+      "name": "Dusk Amulet"
+    },
+    "WeaponWhipTier3": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_Whip_Tier3",
+      "name": "Morning Star"
+    },
+    "WeaponSpearTier2": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_Spear_Tier2",
+      "name": "Halberd"
+    },
+    "Charm_ClampMCMana": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_16",
+      "name": "Infernal Medallion"
+    },
+    "Charm_BoostDefenseForTrap": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_23",
+      "name": "Ghostly Pendant"
+    },
+    "Charm_BoostDefenseAfterGettingHit": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_29",
+      "name": "Haunting Relic"
+    },
+    "DEPRECATED_Charm_PotionHealBoost": {
+      "kind": "relic",
+      "iconGuid": "67e1a3e022b9adc419060f76672c0fce",
+      "iconName": "",
+      "name": "Lorem Ipsum"
+    },
+    "WeaponSpearBase": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponSpearBase"
+    },
+    "Charm_ExtraPotionAfterSave": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_27",
+      "name": "Blood Vial"
     },
     "Clue_Death_MaestrosLocations": {
       "kind": "clue",
@@ -11292,59 +11764,53 @@
       "iconName": "",
       "name": "Melody Sheet for the Fugue of Notre-Dame"
     },
-    "BloodSpikes": {
+    "WeaponDualWield": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponDualWield"
+    },
+    "Clue_Isaac_BossLocation": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Isaac waits in the Clock Tower."
+    },
+    "WeaponSpear": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponSpear"
+    },
+    "DualSword": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "DualSword"
+    },
+    "Charm_BoostXPKillMobFullLife": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_21",
+      "name": "Moonlit Shard"
+    },
+    "WeaponOneHandedTier4": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier4",
+      "name": "Valmanway"
+    },
+    "Charm_KillMobBoostSpeed": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_33",
+      "name": "Mourning Bead"
+    },
+    "RageIncarnation": {
       "kind": "arcana",
       "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Carmilla",
-      "name": "Blood Spikes"
-    },
-    "Charm_BoostDamageBackReduceDamageFront": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_4",
-      "name": "Pale Thorn"
-    },
-    "Charm_PotionGiveMana": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_18",
-      "name": "Nightshade"
-    },
-    "Clue_Leon_HiddenLever": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "A Lever for the Well"
-    },
-    "Clue_Leon_BossDoor": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "A Monster terrorizes Paris"
-    },
-    "WeaponWhipTier3": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Whip_Tier3",
-      "name": "Morning Star"
-    },
-    "Charm_BoostDamageBackHit": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_9",
-      "name": "Vile Trinket"
-    },
-    "Charm_BoostDefenseOnLowLife": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_5",
-      "name": "Shadow Veil"
-    },
-    "WeaponWhipTier4": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Whip_Tier4",
-      "name": "Vampire Killer"
+      "iconName": "T_UI_Items_Spells_Atlas_Doppelganger",
+      "name": "Absolution"
     },
     "Clue_Brauner_StatueInstruction": {
       "kind": "clue",
@@ -11370,335 +11836,47 @@
       "iconName": "",
       "name": "Artist hides in the Main Hall"
     },
-    "Charm_BoostDamageOnLowLife": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_20",
-      "name": "Specter's Whisper"
-    },
-    "Charm_BoostDamageOnControlledMob": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_26",
-      "name": "Abyssal Eye"
-    },
-    "Clue_Doppelganger_FirstCard": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "The First Card"
-    },
-    "Clue_Doppelganger_Prophecy": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "The Prophecy"
-    },
-    "Charm_KillMobBoostSpeed": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_33",
-      "name": "Mourning Bead"
-    },
-    "Charm_BoostDamageOnMobFullLife": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_36",
-      "name": "Sinister Rune"
-    },
-    "WeaponFistBase": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponFistBase"
-    },
-    "WeaponTwoHanded": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponTwoHanded"
-    },
-    "DualSword": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "DualSword"
-    },
-    "WeaponDualWieldTier3": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier3",
-      "name": "Almace and Hauteclaire"
-    },
-    "Charm_BoostSpeedLowMana": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_32",
-      "name": "Dusk Amulet"
-    },
-    "Charm_RoomChangeResetMobSpawner": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_11",
-      "name": "Phantom Ring"
-    },
-    "Clue_SaintLouis_ScaleText": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Balancing the Scales of Justice"
-    },
-    "Clue_Medusa_SpecialAttack": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Guardian's Gaze"
-    },
-    "Clue_Medusa_CanalShortcut": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Cemetary Fountain"
-    },
-    "Clue_Medusa_CemeteryLocation": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "The roots of the Hollow Tree"
-    },
-    "Clue_Medusa_RomanBath": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Roman Baths"
-    },
-    "WeaponAndShield": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponAndShield"
-    },
-    "Charm_BoostDamageAfterBreak": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_30",
-      "name": "Obsidian Fang"
-    },
-    "UniqueItemID": {
-      "kind": "relic",
-      "iconGuid": "67e1a3e022b9adc419060f76672c0fce",
-      "iconName": "T_UI_Items_GenericCharmIcon",
-      "name": "Lorem Ipsum"
-    },
-    "Charm_RevealSecret": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_6",
-      "name": "Gloomstone"
-    },
-    "WeaponWhipTier1": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Whip_Tier1",
-      "name": "Whip"
-    },
-    "Clue_Ferryman_MissingCoins": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Stolen Oboles"
-    },
-    "DEPRECATED_Charm_BoostXPKillMob": {
-      "kind": "relic",
-      "iconGuid": "67e1a3e022b9adc419060f76672c0fce",
-      "iconName": "",
-      "name": "Lorem Ipsum"
-    },
-    "WeaponTwoHandedTier4": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_2H_Tier4",
-      "name": "Excalibur"
-    },
-    "Charm_ChestRecover": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_10",
-      "name": "Crypt Key"
-    },
-    "Clue_Carmilla_ToolSTheft": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Magical Brush"
-    },
-    "Clue_Carmilla_BloodPoem": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Blood Poem"
-    },
-    "Clue_Carmilla_PlanetList": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Organic Astrology"
-    },
-    "Clue_Carmilla_BraunerNote": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Carmilla in the Library"
-    },
-    "Clue_Carmilla_DiaryRequest": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Star Chart"
-    },
     "WeaponOneHanded": {
       "kind": "weapon",
       "iconGuid": "",
       "iconName": "",
       "name": "WeaponOneHanded"
     },
-    "WeaponOneHandedTier1": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier1",
-      "name": "Longsword"
-    },
-    "Charm_BoostDamageAfterParry": {
+    "Charm_BoostManaKillMob": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_25",
-      "name": "Cursed Coin"
+      "iconName": "CharmsIcons_15",
+      "name": "Revenant's Shard"
     },
-    "BoomerangCross": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Leon",
-      "name": "Holy Cross"
-    },
-    "Clue_JoanArc_TowerShortcut": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Carpenter's Crane Sketch"
-    },
-    "Clue_JoanArc_TowerLocation": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "The Warrior is at the top of the Tower."
-    },
-    "WeaponAndShieldTier1": {
+    "WeaponFistTier1": {
       "kind": "weapon",
       "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier1",
-      "name": "Rusted Harp\u00e8 and Aegis"
+      "iconName": "WeaponInventory_WeaponsIcon_Fist_Tier1",
+      "name": "Cestus"
     },
-    "LaserScytheSlash": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Death",
-      "name": "Soul Harvest"
-    },
-    "Charm_GetManaFromDmgReceived": {
+    "Charm_BoostSpeedAfterWhip": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_14",
-      "name": "Banshee's Wail"
+      "iconName": "CharmsIcons_8",
+      "name": "Hollow Bone"
     },
-    "Charm_BoostDefenseOnFullLife": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_24",
-      "name": "Dark Sigil"
-    },
-    "WeaponDualWield": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponDualWield"
-    },
-    "WeaponFistTier3": {
+    "WeaponFistTier4": {
       "kind": "weapon",
       "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Fist_Tier3",
-      "name": "Fists of Talos"
+      "iconName": "WeaponInventory_WeaponsIcon_Fist_Tier4",
+      "name": "Bernhard's Wrath"
     },
-    "WeaponOneHandedTier4": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier4",
-      "name": "Valmanway"
-    },
-    "FireSeismicWave": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Joan",
-      "name": "Infernal Pyre"
-    },
-    "Clue_Talos_ArchitectShortcut": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Blueprints for the Clock Tower"
-    },
-    "Clue_Talos_ArchitectLocation": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Builder flees to the Clock Tower"
-    },
-    "WeaponDualWieldTier4": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier4",
-      "name": "War and Famine"
-    },
-    "Clue_Mammon_DiaryMarch": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Catacomb Relic"
-    },
-    "Clue_Mammon_DiaryJanuary": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Tomb Relic"
-    },
-    "Clue_Mammon_DiaryFebruary": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Hospital Relic"
-    },
-    "Clue_Mammon_EyesDoor": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "A Door made of Flesh and Eyes"
-    },
-    "Charm_ClampMCMana": {
+    "MammonKeyMines": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_16",
-      "name": "Infernal Medallion"
+      "iconName": "CharmsIcons_42",
+      "name": "Thrilling Eye"
     },
-    "Charm_ReduceSpellManaCostSpam": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_3",
-      "name": "Lich's Mark"
-    },
-    "WeaponAndShieldBase": {
+    "WeaponTwoHanded": {
       "kind": "weapon",
       "iconGuid": "",
       "iconName": "",
-      "name": "WeaponAndShieldBase"
+      "name": "WeaponTwoHanded"
     },
     "WeaponTwoHandedTier2": {
       "kind": "weapon",
@@ -11712,89 +11890,29 @@
       "iconName": "WeaponInventory_WeaponsIcon_2H_Tier1",
       "name": "Burnt Sword of Fierbois"
     },
-    "CursedFireBall": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Rose",
-      "name": "Cursed Flame"
+    "Clue_Succubus_HoMLocation": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "The Temptress guards the Hall of Mirrors"
     },
-    "WeaponOneHandedTier3": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier3",
-      "name": "Joyeuse"
-    },
-    "WeaponOneHandedTier2": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_1H_Tier2",
-      "name": "Bastard sword"
-    },
-    "Charm_BoostXPKillMobFullLife": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_21",
-      "name": "Moonlit Shard"
-    },
-    "WeaponFistTier4": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Fist_Tier4",
-      "name": "Bernhard's Wrath"
-    },
-    "Charm_BoostDamageFullLife": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_34",
-      "name": "Forsaken Ring"
-    },
-    "Charm_BoostManaKillMob": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_15",
-      "name": "Revenant's Shard"
-    },
-    "MammonKeyMines": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_42",
-      "name": "Thrilling Eye"
-    },
-    "Charm_InvulnerabilityAfterSave": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_39",
-      "name": "Eldritch Talisman"
-    },
-    "LightCrash": {
-      "kind": "ability",
-      "iconGuid": "c3b03f3ba25cd4c4ea04a936f913539e",
-      "iconName": "PlayerStatus_VaniaIcons_Stomp",
-      "name": "Smash"
-    },
-    "WeaponDualWieldTier2": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier2",
-      "name": "Rapiers"
-    },
-    "MammonKeyHoming": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_41",
-      "name": "Trembling Eye"
-    },
-    "WeaponSpearTier2": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Spear_Tier2",
-      "name": "Halberd"
-    },
-    "WeaponWhip": {
+    "WeaponFist": {
       "kind": "weapon",
       "iconGuid": "",
       "iconName": "",
-      "name": "WeaponWhip"
+      "name": "WeaponFist"
+    },
+    "VaniaLight": {
+      "kind": "ability",
+      "iconGuid": "c3b03f3ba25cd4c4ea04a936f913539e",
+      "iconName": "PlayerStatus_VaniaIcons_Light",
+      "name": "Holy Light"
+    },
+    "Charm_ReduceSpellManaCostSpam": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_3",
+      "name": "Lich's Mark"
     },
     "WeaponFistTier2": {
       "kind": "weapon",
@@ -11802,35 +11920,71 @@
       "iconName": "WeaponInventory_WeaponsIcon_Fist_Tier2",
       "name": "Jewel Knuckles"
     },
-    "Charm_BoostDefenseAfterGettingHit": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_29",
-      "name": "Haunting Relic"
-    },
-    "Charm_BoostDamagePerEmptyPotion": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_13",
-      "name": "Witch's Brew"
-    },
-    "Clue_Succubus_HoMLocation": {
+    "Clue_Ferryman_MissingCoins": {
       "kind": "clue",
       "iconGuid": "",
       "iconName": "",
-      "name": "The Temptress guards the Hall of Mirrors"
+      "name": "Stolen Oboles"
     },
-    "Charm_ExtraPotionAfterSave": {
+    "Charm_LongerMobStagger": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_27",
-      "name": "Blood Vial"
+      "iconName": "CharmsIcons_22",
+      "name": "Ebony Claw"
+    },
+    "Clue_JoanArc_TowerShortcut": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Carpenter's Crane Sketch"
+    },
+    "Clue_JoanArc_TowerLocation": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "The Warrior is at the top of the Tower."
+    },
+    "Detainment": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_SaintLouis",
+      "name": "Chains of Justice"
+    },
+    "WeaponSpearTier3": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_Spear_Tier3",
+      "name": "Gungnir"
     },
     "Charm_HealthPotionHealFullLife": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
       "iconName": "CharmsIcons_12",
       "name": "Witch's Knot"
+    },
+    "UniqueItemID": {
+      "kind": "relic",
+      "iconGuid": "67e1a3e022b9adc419060f76672c0fce",
+      "iconName": "T_UI_Items_GenericCharmIcon",
+      "name": "Lorem Ipsum"
+    },
+    "WeaponAndShieldBase": {
+      "kind": "weapon",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponAndShieldBase"
+    },
+    "Clue_Talos_ArchitectShortcut": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Blueprints for the Clock Tower"
+    },
+    "Clue_Talos_ArchitectLocation": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Builder flees to the Clock Tower"
     },
     "WeaponTwoHandedTier3_Doppelganger": {
       "kind": "weapon",
@@ -11868,107 +12022,17 @@
       "iconName": "",
       "name": "Arondight and Lancelot's Shield"
     },
-    "RiseAndFall": {
+    "WeaponFistTier3": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_Fist_Tier3",
+      "name": "Fists of Talos"
+    },
+    "FreezingMist": {
       "kind": "arcana",
       "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Isaac",
-      "name": "Chronomantic Dive"
-    },
-    "Charm_BoostDamageAfterSpell": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_35",
-      "name": "Twilight Gem"
-    },
-    "WeaponAndShieldTier4": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier4",
-      "name": "Alucard's Sword and Shield"
-    },
-    "Charm_ConsummableChanceBoost": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_2",
-      "name": "Crystallized Blood"
-    },
-    "WeaponFist": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponFist"
-    },
-    "CatacombsGateKeyLeon": {
-      "kind": "keepsake",
-      "iconGuid": "8feb95cfd62581640b7f0bb6e040a2f8",
-      "iconName": "T_UI_Progress_QuestItem_LeonKey",
-      "name": "The Fallen's Key"
-    },
-    "CatacombsGateKeyMedusa": {
-      "kind": "keepsake",
-      "iconGuid": "4455858d4491fcc4c83e358e20f0b313",
-      "iconName": "T_UI_Progress_QuestItem_MedusaKey",
-      "name": "The Prophetess's Key"
-    },
-    "CatacombsGateKeyJeanne": {
-      "kind": "keepsake",
-      "iconGuid": "76bce748e7635b64ea157c21ed721cf9",
-      "iconName": "T_UI_Progress_QuestItem_JeanneKey",
-      "name": "The Warrior's Key"
-    },
-    "NotreDameKey": {
-      "kind": "keepsake",
-      "iconGuid": "e876c3df6c74a3244b80992fdfeef0e8",
-      "iconName": "T_UI_Progress_QuestItem_Brush",
-      "name": "Brauner's Paintbrush"
-    },
-    "FerrymanCompletionKey": {
-      "kind": "keepsake",
-      "iconGuid": "45019ea1b90b39045b1f19c4a7958573",
-      "iconName": "T_UI_Progress_QuestItem_Obol",
-      "name": "Ferryman's Obol"
-    },
-    "WeaponSpearBase": {
-      "kind": "weapon",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "WeaponSpearBase"
-    },
-    "Charm_BoostDamageButReduceLife": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_1",
-      "name": "Beelzebub's Seal"
-    },
-    "WeaponAndShieldTier3": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier3",
-      "name": "Arondight and Lancelot's Shield"
-    },
-    "Clue_Eleanor_KneelDown": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Kneeling is the Way"
-    },
-    "Clue_Eleanor_SealsLocation": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "A Sketch from Talos"
-    },
-    "Clue_Eleanor_TrueWay": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "The Reflection Deceives"
-    },
-    "Clue_Eleanor_Escaping": {
-      "kind": "clue",
-      "iconGuid": "",
-      "iconName": "",
-      "name": "Eleanor Flees to the Cemetary"
+      "iconName": "T_UI_Items_Spells_Atlas_Ferryman",
+      "name": "Freezing Path"
     },
     "AerialDash": {
       "kind": "ability",
@@ -11976,47 +12040,83 @@
       "iconName": "PlayerStatus_VaniaIcons_Dash",
       "name": "Aerial Rush"
     },
-    "WeaponSpearTier3": {
+    "Charm_BoostDamageOnControlledMob": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_26",
+      "name": "Abyssal Eye"
+    },
+    "WeaponTwoHandedBase": {
       "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Spear_Tier3",
-      "name": "Gungnir"
+      "iconGuid": "",
+      "iconName": "",
+      "name": "WeaponTwoHandedBase"
     },
-    "Charm_KillMobRevengeHeal": {
+    "Charm_BoostDamageButReduceLife": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_17",
-      "name": "Wraith's Tear"
+      "iconName": "CharmsIcons_1",
+      "name": "Beelzebub's Seal"
     },
-    "Charm_BoostSpeedAfterSave": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_0",
-      "name": "Sand Charm"
-    },
-    "Charm_NerfDmgOnLowMana": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_7",
-      "name": "Midnight Tear"
-    },
-    "Clue_Isaac_BossLocation": {
+    "Clue_SaintLouis_ScaleText": {
       "kind": "clue",
       "iconGuid": "",
       "iconName": "",
-      "name": "Isaac waits in the Clock Tower."
+      "name": "Balancing the Scales of Justice"
     },
-    "Clue_Arthur_ExcaliburStele": {
+    "Charm_BoostDamageBackHit": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_9",
+      "name": "Vile Trinket"
+    },
+    "RiseAndFall": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Isaac",
+      "name": "Chronomantic Dive"
+    },
+    "Charm_BoostDamageOnMobFullLife": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_36",
+      "name": "Sinister Rune"
+    },
+    "MammonKeyHoming": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_41",
+      "name": "Trembling Eye"
+    },
+    "Clue_Leon_HiddenLever": {
       "kind": "clue",
       "iconGuid": "",
       "iconName": "",
-      "name": "Feat of Strength"
+      "name": "A Lever for the Well"
     },
-    "Charm_BatPet": {
+    "Clue_Leon_BossDoor": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "A Monster terrorizes Paris"
+    },
+    "Charm_ChestRecover": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_38",
-      "name": "Vampire's Fang"
+      "iconName": "CharmsIcons_10",
+      "name": "Crypt Key"
+    },
+    "Charm_BoostDefenseOnFullLife": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_24",
+      "name": "Dark Sigil"
+    },
+    "LifeDrain": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Succubus",
+      "name": "Life Drain"
     },
     "WeaponWhipTier2": {
       "kind": "weapon",
@@ -12024,23 +12124,29 @@
       "iconName": "WeaponInventory_WeaponsIcon_Whip_Tier2",
       "name": "Thorn Whip"
     },
-    "DEPRECATED_Charm_BoostManaOnDmgLowLife": {
+    "Charm_RoomChangeResetMobSpawner": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_31",
-      "name": "Soul Fragment"
+      "iconName": "CharmsIcons_11",
+      "name": "Phantom Ring"
     },
-    "Charm_KillMobBoostDamageInflicted": {
+    "Charm_BoostDamageOnLowLife": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_40",
-      "name": "Necro Charm"
+      "iconName": "CharmsIcons_20",
+      "name": "Specter's Whisper"
     },
-    "MammonKeyCrossFire": {
-      "kind": "relic",
-      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_43",
-      "name": "Oozing Eye"
+    "WeaponDualWieldTier3": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier3",
+      "name": "Almace and Hauteclaire"
+    },
+    "WeaponAndShieldTier1": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier1",
+      "name": "Rusted Harp\u00e8 and Aegis"
     },
     "Charm_BoostDamageWhenUnGrounded": {
       "kind": "relic",
@@ -12048,11 +12154,59 @@
       "iconName": "CharmsIcons_19",
       "name": "Raven's Feather"
     },
-    "WeaponTwoHandedTier3": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_2H_Tier3",
-      "name": "Durandal"
+    "Charm_BoostDamageFullLife": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_34",
+      "name": "Forsaken Ring"
+    },
+    "Clue_Medusa_SpecialAttack": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Guardian's Gaze"
+    },
+    "Clue_Medusa_CanalShortcut": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Cemetary Fountain"
+    },
+    "Clue_Medusa_CemeteryLocation": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "The roots of the Hollow Tree"
+    },
+    "Clue_Medusa_RomanBath": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Roman Baths"
+    },
+    "Clue_Mammon_DiaryMarch": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Catacomb Relic"
+    },
+    "Clue_Mammon_DiaryJanuary": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Tomb Relic"
+    },
+    "Clue_Mammon_DiaryFebruary": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Hospital Relic"
+    },
+    "Clue_Mammon_EyesDoor": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "A Door made of Flesh and Eyes"
     },
     "TargetingChargingWheels": {
       "kind": "arcana",
@@ -12060,19 +12214,55 @@
       "iconName": "T_UI_Items_Spells_Atlas_Mammon",
       "name": "Wheel of Chaos"
     },
-    "Charm_GainHPHitMobNoPotion": {
+    "WhipPendulum": {
+      "kind": "ability",
+      "iconGuid": "c3b03f3ba25cd4c4ea04a936f913539e",
+      "iconName": "PlayerStatus_VaniaIcons_Whip",
+      "name": "Arcane Whip"
+    },
+    "Charm_TankOneHit": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_37",
-      "name": "Blackened Heart"
+      "iconName": "CharmsIcons_44",
+      "name": "Family's Grace"
     },
-    "Charm_BoostDefenseForTrap": {
+    "Charm_BatPet": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_23",
-      "name": "Ghostly Pendant"
+      "iconName": "CharmsIcons_38",
+      "name": "Vampire's Fang"
     },
-    "DEPRECATED_Charm_PotionHealBoost": {
+    "Clue_Doppelganger_FirstCard": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "The First Card"
+    },
+    "Clue_Doppelganger_Prophecy": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "The Prophecy"
+    },
+    "Charm_BoostDamageAfterBreak": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_30",
+      "name": "Obsidian Fang"
+    },
+    "PetrifyingRay": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Medusa",
+      "name": "Petrifying Gaze"
+    },
+    "FireSeismicWave": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Joan",
+      "name": "Infernal Pyre"
+    },
+    "DEPRECATED_Charm_BoostXPKillMob": {
       "kind": "relic",
       "iconGuid": "67e1a3e022b9adc419060f76672c0fce",
       "iconName": "",
@@ -12084,59 +12274,89 @@
       "iconName": "WeaponInventory_WeaponsIcon_Spear_Tier1",
       "name": "Lance"
     },
-    "PetrifyingRay": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Medusa",
-      "name": "Petrifying Gaze"
+    "WeaponAndShieldTier4": {
+      "kind": "weapon",
+      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
+      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier4",
+      "name": "Alucard's Sword and Shield"
     },
-    "Charm_LongerMobStagger": {
+    "Charm_PotionGiveMana": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_22",
-      "name": "Ebony Claw"
+      "iconName": "CharmsIcons_18",
+      "name": "Nightshade"
     },
-    "GiantFist": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_Talos",
-      "name": "Fist of Talos"
-    },
-    "Detainment": {
-      "kind": "arcana",
-      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
-      "iconName": "T_UI_Items_Spells_Atlas_SaintLouis",
-      "name": "Chains of Justice"
-    },
-    "DoubleJump": {
-      "kind": "ability",
-      "iconGuid": "c3b03f3ba25cd4c4ea04a936f913539e",
-      "iconName": "PlayerStatus_VaniaIcons_DoubleJump",
-      "name": "Double Jump"
-    },
-    "WeaponAndShieldTier2": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_SwordShield_Tier2",
-      "name": "Fleuret and Tower Shield"
-    },
-    "WeaponSpearTier4": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_Spear_Tier4",
-      "name": "Chauve-Souris"
-    },
-    "Charm_BoostSpeedAfterWhip": {
+    "Charm_BoostDamagePerEmptyPotion": {
       "kind": "relic",
       "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
-      "iconName": "CharmsIcons_8",
-      "name": "Hollow Bone"
+      "iconName": "CharmsIcons_13",
+      "name": "Witch's Brew"
     },
-    "WeaponDualWieldTier1": {
-      "kind": "weapon",
-      "iconGuid": "ffc3a523f7306e84b83f5d59217fe361",
-      "iconName": "WeaponInventory_WeaponsIcon_DualWield_Tier1",
-      "name": "Pair of Longswords"
+    "Charm_ConsummableChanceBoost": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_2",
+      "name": "Crystallized Blood"
+    },
+    "Clue_Carmilla_ToolSTheft": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Magical Brush"
+    },
+    "Clue_Carmilla_BloodPoem": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Blood Poem"
+    },
+    "Clue_Carmilla_PlanetList": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Organic Astrology"
+    },
+    "Clue_Carmilla_BraunerNote": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Carmilla in the Library"
+    },
+    "Clue_Carmilla_DiaryRequest": {
+      "kind": "clue",
+      "iconGuid": "",
+      "iconName": "",
+      "name": "Star Chart"
+    },
+    "Charm_BoostDamageBackReduceDamageFront": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_4",
+      "name": "Pale Thorn"
+    },
+    "BoomerangCross": {
+      "kind": "arcana",
+      "iconGuid": "28e0893a6d9745e44ab9892d72077d63",
+      "iconName": "T_UI_Items_Spells_Atlas_Leon",
+      "name": "Holy Cross"
+    },
+    "Charm_GainHPHitMobNoPotion": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_37",
+      "name": "Blackened Heart"
+    },
+    "Charm_BoostDefenseOnLowLife": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_5",
+      "name": "Shadow Veil"
+    },
+    "Charm_BoostDamageAfterSpell": {
+      "kind": "relic",
+      "iconGuid": "9fa14ae72f1781941ab83dbf27a7a291",
+      "iconName": "CharmsIcons_35",
+      "name": "Twilight Gem"
     }
   },
   "reference": {

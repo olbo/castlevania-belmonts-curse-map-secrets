@@ -2,7 +2,7 @@
 
 Adds collectible and secret passage markers to the map in Castlevania: Belmont's Curse. Choose which categories to show, hover markers for their names, and hide items you've already collected. Uses the game's icons and menu font.
 
-![Marker tooltip](https://raw.githubusercontent.com/ollieatkinson/castlevania-belmonts-curse-map-secrets/trunk/docs/screenshots/marker-tooltip.png)
+![Marker tooltip](https://raw.githubusercontent.com/olbo/castlevania-belmonts-curse-map-secrets/trunk/docs/screenshots/marker-tooltip.png)
 
 [More screenshots](docs/screenshots)
 
@@ -40,7 +40,9 @@ Use key names such as `F4`, `Insert` or `M`. Set a shortcut to `None` to disable
 
 Experience statues have a separate toggle, off by default. Collected statues are hidden when **Hide collected / found** is enabled, including those collected before installing the mod.
 
-Native breakable walls also use their individual save IDs, so previously broken walls can be hidden without revisiting them.
+Version **0.1.10-preview.4** tracks 42 breakable walls and 58 door barricades using their individual save IDs. It tracks 12 scripted encounters across the Clock Tower, Catacombs, Main Hall and Hall of Mirrors separately. It removes duplicate guide pins inside five combat arenas and checks saved completion when a room temporarily reports a pickup or encounter as incomplete.
+
+If a completed marker stays visible, enable **Marker tooltips** and **Hide collected / found** in the filters. Hover over the marker until its label appears, then share `BepInEx/LogOutput.log` before restarting. The preview logs the marker ID, tracking method, completion result and filter setting.
 
 Spirit ghosts that grant clues appear under **Clues**, at their interaction points. Clue markers hide after obtaining the corresponding clue when **Hide collected / found** is enabled.
 
@@ -48,7 +50,9 @@ Spirit ghosts that grant clues appear under **Clues**, at their interaction poin
 
 Some activities and hidden paths have no confirmed completion flag and may remain visible after finishing them, including on a 100% save. Their tooltip says **Completion not tracked**; **Hide collected / found** keeps them visible. **Completion unknown** means a marker has completion tracking but its current state could not be determined. Uncertain locations are hidden unless you enable **Unverified locations**. Previously read lore may appear until read again with the mod installed; tracked lore says **Read to mark as found**. Markers aren't filtered by your unlocked abilities.
 
-The mod doesn't change your game saves. The current marker catalog was regenerated and checked against Steam build **26485918 / game version 1.1.4** (696 markers across 384 audited rooms), but other builds, including Xbox app on PC, can load without matching its DLL hash. This does not guarantee compatibility with every build. Startup logs the game's version and `GameAssembly.dll` SHA-256 in `BepInEx/LogOutput.log`; a different or unreadable hash does not block loading. Hooks and components load independently, and features fall back only when they fail. If collection or exploration filtering fails, markers remain visible and filtering is retried the next time you open the map. Include the log when reporting compatibility problems.
+The catalog includes 15 wall locations and 29 challenges without confirmed completion flags, including platforming challenges. These stay visible so that visiting a room never marks an unfinished challenge as complete.
+
+The mod doesn't change your game saves. The current marker catalog was regenerated and checked against Steam build **27097039 / game version 1.1.5** (709 markers across 384 audited rooms), but other builds, including Xbox app on PC, can load without matching its DLL hash. This does not guarantee compatibility with every build. Startup logs the game's version and `GameAssembly.dll` SHA-256 in `BepInEx/LogOutput.log`. A different or unreadable hash does not block loading. Hooks and components load independently, and features fall back only when they fail. If collection or exploration filtering fails, markers remain visible and filtering is retried the next time you open the map. Include the log when reporting compatibility problems.
 
 ## Building
 

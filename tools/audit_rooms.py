@@ -8,7 +8,7 @@ counts=collections.Counter();scenes={s:b for s,b in x['catalog_entries'](g).item
 assets=json.loads((out.parent/'map-assist-assets-cache.json').read_text())
 for num,(scene,bundle) in enumerate(sorted(scenes.items()),1):
  target=out/(pathlib.Path(scene).stem+'.json')
- if target.exists() and json.loads(target.read_text()).get('schema')==5:continue
+ if target.exists() and json.loads(target.read_text()).get('schema')==7:continue
  e=UnityPy.load(str(b/bundle));gos=[];rootinfo=None
  for o in e.objects:
   if o.type.name=='MonoBehaviour':
@@ -22,8 +22,8 @@ for num,(scene,bundle) in enumerate(sorted(scenes.items()),1):
  assigned=context_ids(components_by_id.values())
  bindings=clue_bindings(list(components_by_id.values()),assets)
  interaction_ids={object_id for _,object_id in bindings};interaction_positions={}
- def pos(tid):
-  p=(0.,0.,0.);seen=set()
+ def pos(tid,p=(0.,0.,0.)):
+  seen=set()
   while tid!=root:
    if not tid or tid in seen:return None
    seen.add(tid);t=file.objects[tid].read_typetree();p=x['transformed'](p,t);tid=t['m_Father']['m_PathID']
@@ -38,6 +38,8 @@ for num,(scene,bundle) in enumerate(sorted(scenes.items()),1):
     components.append(components_by_id[co.path_id])
     if co.path_id in assigned:context_id=assigned[co.path_id]
   save=next((c.get('Id') or c.get('m_SizeDelta') for c in components if 'saveStateTranslator' in c),None)
+  # Barricades have no prefab ID. Their only save key is on the room context.
+  if d['m_Name'].startswith('GPE_DestructibleBarricade') and context_id:save=context_id
   interesting=any(any(k in c for k in ['resetableSecretZone','secretZoneToResetIndexes','itemData','closeUpData','clueItem','clueToGive','characterID','arcanaCodexData','virtueData','keyToSet','progressionKey']) for c in components)
   for comp in list(components):
    ref=comp.get('itemGiver')
@@ -49,9 +51,18 @@ for num,(scene,bundle) in enumerate(sorted(scenes.items()),1):
   if o.path_id in interaction_ids:interaction_positions[o.path_id]=p
   if not save and not interesting:continue
   name=re.sub(r'(\(Clone\)| \(\d+\))$','',d['m_Name']);counts[name]+=1
-  gos.append(dict(name=d['m_Name'],id=save,contextId=context_id,x=p[0],y=p[1],components=components))
+  obj=dict(name=d['m_Name'],id=save,contextId=context_id,x=p[0],y=p[1],components=components)
+  # Encounter markers sit at the gate origin, often a corner of the arena.
+  if name=='GPE_EncounterGate_MainEntity':
+   ref=next((c['polygonCollider2D'] for c in components if 'polygonCollider2D' in c),None)
+   if ref and not ref['m_FileID'] and ref['m_PathID']:
+    poly=file.objects[ref['m_PathID']].read_typetree()
+    if poly['m_GameObject']['m_PathID']==o.path_id:
+     offset=poly['m_Offset']
+     obj['arena']=[[pos(tid,(v['x']+offset['x'],v['y']+offset['y'],0.)) for v in path] for path in poly['m_Points']['m_Paths']]
+  gos.append(obj)
  interactions=[dict(itemId=item,x=interaction_positions[object_id][0],y=interaction_positions[object_id][1]) for item,object_id in bindings if object_id in interaction_positions]
- result=dict(schema=5,scene=scene,world=pathlib.Path(scene).parent.name,room=pathlib.Path(scene).parent.name+'_'+pathlib.Path(scene).stem,root=rootinfo,externals=[v.path for v in file.externals],objects=gos,clueInteractions=interactions)
+ result=dict(schema=7,scene=scene,world=pathlib.Path(scene).parent.name,room=pathlib.Path(scene).parent.name+'_'+pathlib.Path(scene).stem,root=rootinfo,externals=[v.path for v in file.externals],objects=gos,clueInteractions=interactions)
  target.write_text(json.dumps(result))
  if num%25==0:print('Audited',num,'/',len(scenes),flush=True)
 print('Cached',len(list(out.glob('*.json'))),'rooms',flush=True)

@@ -23,15 +23,21 @@ Check(catalog.Markers.Count(m => m.ItemId == "Clue_Brauner_NotreDamePainting") =
 const string wallPrefab = "5ca47261-a8c9-4b7a-a5f2-52c00ff595c0";
 const string statuePrefab = "bcc12ecd-555d-461f-a01f-d141c80e4761";
 var walls = catalog.Markers.Where(m => m.Category == MarkerKind.Wall && m.Source == "game").ToArray();
-Check(walls.Length == 42, "Native wall coverage changed.");
+Check(walls.Length == 100, "Expected 42 destructible walls and 58 door barricades.");
+Check(walls.Count(m => m.Id.Contains(wallPrefab)) == 42, "Existing wall marker identities changed.");
+Check(walls.Count(m => m.Name == "Break from the west") == 34 && walls.Count(m => m.Name == "Break from the east") == 24,
+    "Both directions of door barricades must have their own markers.");
 Check(walls.Select(m => m.SaveId).Distinct().Count() == walls.Length, "Walls must use individual context IDs.");
 foreach (var wall in walls)
 {
     Check(wall.SaveId.Length > 0 && wall.SaveId != wallPrefab && wall.State == "activated", "Wall completion ID is missing or shared.");
-    Check(wall.Id.Contains(wallPrefab), "Existing wall marker identity must survive the save-ID migration.");
+    Check(wall.Id.Contains(wallPrefab) || wall.Id.Contains(wall.SaveId), "Unexpected wall marker identity.");
     Check(MarkerRules.CollectionSaveId(wall, wallPrefab) == wall.SaveId, "An old shared alias overrode a wall context ID.");
 }
-foreach (var statue in catalog.Markers.Where(m => m.Category == MarkerKind.Experience))
+var statues = catalog.Markers.Where(m => m.Category == MarkerKind.Experience).ToArray();
+Check(statues.Length == 147 && statues.Select(m => m.SaveId).Distinct().Count() == 147,
+    "Each experience stone needs its own save ID.");
+foreach (var statue in statues)
     Check(MarkerRules.CollectionSaveId(statue, statuePrefab) == statue.SaveId && statue.SaveId != statuePrefab,
         "The experience statue fix regressed.");
 
@@ -67,4 +73,49 @@ foreach (var json in new[] { "{}", "corrupt", "{\"activated\":null}", "{\"activa
 }
 Check(MarkerRules.ReadCollectionState("{\"isComplete\":true}", "isComplete") == CollectionState.Collected,
     "Encounter completion must still use its own flag.");
+var cemetery = catalog.Markers.Where(m => m.World == "World_Biome_02_InnocentsCemetery").ToArray();
+Check(cemetery.Count(m => m.Category == MarkerKind.Wall) == 7 &&
+    cemetery.Where(m => m.Category == MarkerKind.Wall).All(m => m.State == "activated"),
+    "All seven cemetery walls should be tracked without duplicate guide pins.");
+Check(cemetery.Any(m => m.Category == MarkerKind.Wall && m.SaveId == "70b52f96-2b15-4aed-86c8-7ecfcb2900e1"),
+    "Read the barricade's context ID, not its parent door.");
+Check(cemetery.Count(m => m.State == "encounter") == 8 &&
+    !cemetery.Any(m => m.Id is "reference:195662" or "reference:197160"),
+    "Guide pins inside neighbouring combat arenas must not remain after the encounter is complete.");
+Check(cemetery.Any(m => m.Name == "Platforming Challenge" && m.State == "unknown"),
+    "Keep platforming challenges without a completion flag visible.");
+foreach (var key in new[] { "activated", "isComplete" })
+{
+    var done = "{\"" + key + "\":true}";
+    var pending = "{\"" + key + "\":false}";
+    foreach (var stale in new[] { null, pending, "{}", "invalid" })
+    {
+        Check(MarkerRules.PermanentState(stale, done, key) == CollectionState.Collected, "Saved completion was lost.");
+        Check(MarkerRules.PermanentState(done, stale, key) == CollectionState.Collected, "Runtime completion was lost.");
+    }
+    Check(MarkerRules.PermanentState(pending, pending, key) == CollectionState.Uncollected, "Incomplete marker was hidden.");
+    Check(MarkerRules.PermanentState(null, "{}", key) == CollectionState.Unknown, "Unsupported state should remain unknown.");
+}
+var talos = catalog.Markers.Where(m => m.Id is "reference:195759" or "reference:197009").OrderBy(m => m.Y).ToArray();
+Check(talos.Length == 2 && talos[0].Id == "reference:195759" && talos[1].Id == "reference:197009", "Both floors need their own fight.");
+var fights = new Dictionary<string,string> {
+    ["c9154ee7-94f1-43ff-b47b-26458ac3c651"] = "{\"state\":2}",
+    ["81718905-ff3e-402c-89e6-24e12d5a420f"] = "{\"state\":1}"
+};
+Check(MarkerRules.PermanentState(null, fights[talos[0].SaveId], "state") == CollectionState.Collected, "Lower fight cleared.");
+Check(MarkerRules.PermanentState(null, fights[talos[1].SaveId], "state") == CollectionState.Uncollected, "Upper fight still active.");
+Check(MarkerRules.ReadCollectionState("{\"state\":3}", "state") == CollectionState.Unknown, "Unexpected stage must stay visible.");
+var upper = catalog.Markers.Single(m => m.Id == "reference:195318");
+Check(upper.State == "scripted" && upper.FinalStep == 1 && upper.SaveId == "c9ef1f4d-0821-4a47-b08a-710a322c3767", "Upper Clock Tower fight ID.");
+Check(MarkerRules.PermanentState(null, "{\"state\":1}", "state", 1) == CollectionState.Collected, "Upper room ends at one.");
+Check(MarkerRules.PermanentState("{\"state\":0}", null, "state", 1) == CollectionState.Uncollected, "Upper room incomplete.");
+Check(MarkerRules.PermanentState(null, "{\"state\":2}", "state", 1) == CollectionState.Unknown, "Unexpected upper room step.");
+var scripted = catalog.Markers.Where(m => m.State == "scripted").ToArray();
+Check(scripted.Length == 12 && scripted.Select(m => m.SaveId).Distinct().Count() == 12, "Each fight needs a distinct controller.");
+foreach (var fight in scripted)
+{
+    string Step(int n) => "{\"state\":" + n + "}";
+    Check(MarkerRules.PermanentState(null, Step(fight.FinalStep), "state", fight.FinalStep) == CollectionState.Collected, fight.Id);
+    Check(MarkerRules.PermanentState(null, Step(fight.FinalStep - 1), "state", fight.FinalStep) == CollectionState.Uncollected, fight.Id);
+}
 Console.WriteLine($"Passed {checks} checks; {walls.Length} native walls use individual save IDs.");

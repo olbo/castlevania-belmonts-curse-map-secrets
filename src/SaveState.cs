@@ -146,18 +146,25 @@ internal static class SaveState
         {
             // Old observation files may contain a shared prefab ID from room setup.
             var actualId = MarkerRules.CollectionSaveId(marker, aliases.GetValueOrDefault(marker.Id));
-            if (live.TryGetValue(marker.Room + ":" + actualId, out var collected)) return collected ? CollectionState.Collected : CollectionState.Uncollected;
+            var permanent = marker.State is "activated" or "encounter" or "scripted";
+            var observed = live.TryGetValue(marker.Room + ":" + actualId, out var collected);
+            if (observed && collected) return CollectionState.Collected;
+            if (observed && !permanent) return CollectionState.Uncollected;
             var save = SaveLogic.Get();
             if (!save) return CollectionState.Unknown;
-            var key = marker.State == "encounter" ? "isComplete" : "activated";
+            var key = marker.State switch { "encounter" => "isComplete", "scripted" => "state", _ => "activated" };
             var runtime = save.RuntimeWorldSave;
-            if (marker.World == world && runtime?.savableEntityStates != null && runtime.savableEntityStates.TryGetValue(actualId, out var current))
-                return MarkerRules.ReadCollectionState(current, key);
+            string? current = null;
+            if (marker.World == world && runtime?.savableEntityStates != null)
+                runtime.savableEntityStates.TryGetValue(actualId, out current);
+            if (current != null && !permanent) return MarkerRules.ReadCollectionState(current, key);
+            string? saved = null;
             var worlds = save.CurrentSave?.worldSaves;
             if (worlds != null && worlds.TryGetValue(marker.World, out var savedWorld)
-                && savedWorld?.savableEntityStates != null && savedWorld.savableEntityStates.TryGetValue(actualId, out var saved))
-                return MarkerRules.ReadCollectionState(saved, key);
-            return CollectionState.Uncollected;
+                && savedWorld?.savableEntityStates != null)
+                savedWorld.savableEntityStates.TryGetValue(actualId, out saved);
+            return permanent ? MarkerRules.PermanentState(current, saved, key, marker.FinalStep)
+                : MarkerRules.ReadCollectionState(saved, key);
         }
         if (marker.State == "item" && snapshotReady) return CollectionState.Uncollected;
         if (marker.State == "progression" && snapshotReady) return CollectionState.Uncollected;

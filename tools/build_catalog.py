@@ -1,4 +1,5 @@
 """Build factual marker mappings from local room/asset audits and an optional guide cross-check."""
+from scripted_fights import FIGHTS
 import json,pathlib,collections,math,re,hashlib,sys,argparse,base64
 p=argparse.ArgumentParser();p.add_argument("cache",type=pathlib.Path);p.add_argument("game",type=pathlib.Path);p.add_argument("output",type=pathlib.Path)
 p.add_argument('--reference',type=pathlib.Path,default=pathlib.Path(__file__).resolve().parent.parent/'data/reference-source.json');args=p.parse_args()
@@ -16,6 +17,16 @@ for codex in CODEX.values():
  key={'Leon_CodexData':'CatacombsGateKeyLeon','JoanArc_CodexData':'CatacombsGateKeyJeanne','Medusa_CodexData':'CatacombsGateKeyMedusa'}.get(codex['m_Name'])
  if key:CHAR_FOR_KEY[key]=A[str(codex['characterID']['m_PathID'])]['data']['_guid']
 markers=[];definitions={};native_keys=set();secrets=[];configs={}
+arenas=collections.defaultdict(list)
+def world_point(room,x,y):
+ coord=ROOMS[room]['root']['worldRoomData']['positionCoord']
+ return x+coord['x']*24,y+coord['y']*13
+def in_arena(x,y,path):
+ # Ray crossing also handles non-rectangular gates.
+ inside=False
+ for (x1,y1),(x2,y2) in zip(path,path[1:]+path[:1]):
+  if (y1>y)!=(y2>y) and x<x1+(x2-x1)*(y-y1)/(y2-y1):inside=not inside
+ return inside
 def definition(item):
  id=item['itemID'];ref=item.get('itemDisplayIconAtlased',{})
  if not ref.get('m_AssetGUID'):ref=item.get('itemDisplayIconRef',{})
@@ -51,7 +62,14 @@ for room,r in sorted(ROOMS.items()):
    else:m=add(r,kind,o['x'],o['y'],save=save,state='activated',name=n)
    if 'AtkUp' in n:m['symbol']='attack'
    elif 'DefUp' in n:m['symbol']='defence'
-  if save and n.startswith('GPE_EncounterGate_MainEntity'):add(r,'challenge',o['x'],o['y'],save=save,state='encounter',name='Combat room')
+  if save and n.startswith('GPE_EncounterGate_MainEntity'):
+   add(r,'challenge',o['x'],o['y'],save=save,state='encounter',name='Combat room')
+   for path in o.get('arena',[]):arenas[r['world']].append([world_point(room,*point) for point in path])
+  if n.startswith(('GPE_DestructibleBarricadeLeft','GPE_DestructibleBarricadeRight')):
+   # The child barricade has its own activated flag. The parent door has a different save format.
+   if not o.get('contextId'):raise ValueError(f"Missing barricade ID in {room}")
+   side='west' if n.startswith('GPE_DestructibleBarricadeLeft') else 'east'
+   add(r,'wall',o['x'],o['y'],save=o['contextId'],name='Break from the '+side)
   if save and n.startswith('GPE_DestructibleWall'):
    actual=o.get('contextId','')
    if not actual or actual==save:raise ValueError(f"Missing unique breakable-wall ID in {room}")
@@ -132,6 +150,24 @@ for ref in reference:
    native=min(candidates,key=lore_distance)
    if lore_distance(native)<5:
     native['corroboratedLore']=True;linked[kind]+=1;continue
+ # Guide points near a room boundary can be assigned to the neighbouring room.
+ # Keep the actual game marker and its save key instead of a second, untracked pin.
+ if kind=='wall':
+  point=world_point(room,x,y)
+  if any(m['source']=='game' and m['kind']=='wall' and m['world']==r['world']
+         and math.dist(point,world_point(m['room'],m['x'],m['y']))<5 for m in markers):
+   linked[kind]+=1;continue
+ if kind=='challenge' and ref['title']=='Combat Room':
+  if any(in_arena(*world_point(room,x,y),path) for path in arenas[r['world']]):
+   linked[kind]+=1;continue
+ # Resolve independently scripted fights before the nearby-pin merge.
+ if kind=='challenge' and ref['siteId'] in FIGHTS:
+  machine,step=FIGHTS[ref['siteId']]
+  if not any(o['contextId']==machine and any(len(c.get('stateMachineSteps',[]))==step+1 for c in o['components']) for o in r['objects']):
+   raise ValueError(f"Missing scripted encounter {machine} in {room}")
+  marker=add(r,kind,x,y,save=machine,state='scripted',name='Combat room',source='reference',uid='reference:'+str(ref['siteId']))
+  marker['finalStep']=step
+  linked[kind]+=1;continue
  if kind in ['challenge','wall'] and near:
   best=min(near,key=lambda m:math.hypot(m['x']-x,m['y']-y))
   if math.hypot(best['x']-x,best['y']-y)<18:linked[kind]+=1;continue

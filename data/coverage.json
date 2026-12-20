@@ -17,12 +17,12 @@
     "arcana": 18,
     "clue": 41,
     "upgrade": 28,
-    "challenge": 81,
     "experience": 147,
+    "wall": 115,
+    "challenge": 79,
     "health": 24,
     "relic": 44,
     "mana": 24,
-    "wall": 100,
     "ability": 5,
     "lore": 17,
     "keepsake": 6,
@@ -30,11 +30,11 @@
     "objective": 8,
     "puzzle": 18
   },
-  "native": 450,
+  "native": 508,
   "referenceLinked": {
-    "wall": 53,
+    "wall": 96,
     "secret": 76,
-    "challenge": 35,
+    "challenge": 49,
     "lore": 8
   },
   "unverified": [
@@ -67,13 +67,6 @@
       "ambiguous": false
     },
     {
-      "siteId": 195213,
-      "kind": "wall",
-      "room": "World_Biome_06_MainHall_MainHall_MVP_Room_14_uid259",
-      "distance": 8.672401874435764,
-      "ambiguous": false
-    },
-    {
       "siteId": 195238,
       "kind": "secret",
       "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room19_uid118",
@@ -92,20 +85,6 @@
       "kind": "secret",
       "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room06_uid104",
       "distance": 0.0,
-      "ambiguous": false
-    },
-    {
-      "siteId": 195332,
-      "kind": "wall",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room43_uid136",
-      "distance": 15.58802331743513,
-      "ambiguous": false
-    },
-    {
-      "siteId": 195360,
-      "kind": "wall",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room41_uid131",
-      "distance": 7.000180879207383,
       "ambiguous": false
     },
     {
@@ -179,13 +158,6 @@
       "ambiguous": false
     },
     {
-      "siteId": 195662,
-      "kind": "challenge",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room22_uid110",
-      "distance": 0.0,
-      "ambiguous": true
-    },
-    {
       "siteId": 195741,
       "kind": "secret",
       "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room01_uid82",
@@ -256,13 +228,6 @@
       "ambiguous": false
     },
     {
-      "siteId": 196466,
-      "kind": "wall",
-      "room": "World_Biome_08_Library_Library_MVP_Room_11_uid104",
-      "distance": 0.0,
-      "ambiguous": true
-    },
-    {
       "siteId": 196707,
       "kind": "secret",
       "room": "World_Biome_09_ClockTower_ClockTower_MVP_Room57_uid161",
@@ -284,13 +249,6 @@
       "ambiguous": false
     },
     {
-      "siteId": 197038,
-      "kind": "challenge",
-      "room": "World_Biome_01_Streets_Poor_StreetsPoorV2_Room10_uid92",
-      "distance": 0.0,
-      "ambiguous": true
-    },
-    {
       "siteId": 197059,
       "kind": "secret",
       "room": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_08_uid106",
@@ -309,13 +267,6 @@
       "kind": "secret",
       "room": "World_Biome_10_HallOfMirrors_HallOfMirrors_MVP_Room_34_uid134",
       "distance": 0.0,
-      "ambiguous": false
-    },
-    {
-      "siteId": 197160,
-      "kind": "challenge",
-      "room": "World_Biome_02_InnocentsCemetery_Cemetery2_Room34_uid122",
-      "distance": 8.692350179508509,
       "ambiguous": false
     },
     {
@@ -404,10 +355,10 @@
     }
   ],
   "unknownCompletion": {
-    "wall": 58,
+    "wall": 15,
     "objective": 7,
     "secret": 34,
-    "challenge": 43,
+    "challenge": 29,
     "puzzle": 16,
     "lore": 9
   }
